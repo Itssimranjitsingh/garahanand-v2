@@ -16,7 +16,7 @@ type BlogPageProps = {
   params: Promise<{ locale: string }>;
 };
 
-export const revalidate = 3600;
+export const revalidate = 60;
 
 function BlogPostRow(props: {
   post: BlogPostListItem;
