@@ -18,6 +18,7 @@ export function HomeNavbar() {
     { label: t('about'), href: '/v2#about' },
     { label: t('blog'), href: '/v2/blog' },
     { label: t('team'), href: '/v2/team' },
+    { label: t('rules'), href: '/v2/rules' },
   ];
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const closeMenu = () => {

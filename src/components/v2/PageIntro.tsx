@@ -1,7 +1,7 @@
 import { HomeSection } from '@/components/v2/home/HomeSection';
 
 /**
- * Opening section shared by the inner pages (blog, team).
+ * Opening section shared by the inner pages (blog, team, rules).
  *
  * @param props Page heading, intro and optional eyebrow.
  * @returns The page introduction.
@@ -14,7 +14,7 @@ export function PageIntro(props: {
   return (
     <HomeSection tone="dark">
       {props.eyebrow ? (
-        <p className="mb-2 font-display text-lg text-gold italic">
+        <p className="mb-2 font-display text-lg text-gold italic [font-synthesis-style:none]">
           {props.eyebrow}
         </p>
       ) : null}

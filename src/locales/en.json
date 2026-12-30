@@ -29,6 +29,7 @@
     "about": "About",
     "blog": "Blog",
     "team": "Team",
+    "rules": "Rules",
     "seva": "Seva",
     "open_menu": "Open menu",
     "close_menu": "Close menu"
@@ -296,6 +297,96 @@
     "hero_image_alt": "Image for {title}",
     "not_found_title": "Post not found",
     "not_found_description": "This blog post could not be found."
+  },
+  "RulesPage": {
+    "meta_title": "Rules and regulations | GarhAnand",
+    "meta_description": "How Gurbani manuscripts are taught, written, checked, and preserved at GarhAnand.",
+    "invocation": "ੴ Satigur Prasad (By the Grace of the True Guru)",
+    "heading": "Rules and regulations",
+    "intro": "The principles that guide how Gurbani manuscripts are taught, written, checked, and preserved.",
+    "contents_heading": "Contents",
+    "rules": [
+      {
+        "title": "Purpose and mission",
+        "body": "Garh Anand is committed to reviving the declining Sikh tradition of handwritten Gurbani manuscripts.\n\nTo achieve this, it conducts camps, workshops, online and offline classes, lectures, and seminars.\n\nAt Garh Anand, students are taught every aspect of manuscript writing, starting from the structure of individual letters to joining letters, preparing paper for writing Gurbani, and understanding pens, ink, margins, hartal (the yellow pigment used to correct mistakes), and other writing techniques. This ensures that mistakes of any kind are avoided while writing Gurbani.\n\nStudents are not permitted to begin writing Gurbani until they become proficient in handwriting and have thoroughly mastered all the prescribed rules.\n\nGarh Anand also provides writers with all the necessary materials, including paper, pens, ink, and writing supports or seating arrangements."
+      },
+      {
+        "title": "Traditional teaching methodology",
+        "body": "Garh Anand gives preference to the traditional educational system, following the established methods of learning and teaching manuscript writing (Santhiya).\n\nThe learning process follows these stages:\n\n1. Introduction to the pen: New students are first introduced to the pen and given basic practice so that their hands become accustomed to handling ink and writing with a pen.\n2. Learning the Gurmukhi alphabet: Students are taught and required to master all 35 Gurmukhi letters.\n3. Learning the alphabet combinations: Once students gain control over writing individual letters, they practise the Gurmukhi Muharni (alphabet combinations).\n4. Joining letters and writing: Students practise joining letters and writing short passages.\n5. Historical and literary writing: Students write stories and poetry from the lives and history of the Sikh Gurus and great Sikh personalities.\n\nThese exercises ensure that students are ready to move to the next stage. They must overcome haste, develop patience and steadiness (Sehaj), and become capable of beginning a manuscript (Pothi).\n\nInitially, for practice, students are asked to prepare a manuscript of one of the smaller religious texts traditionally taught in Sikh seminaries (Taksals) and traditional institutions (Sampradaye).\n\nOnly when their handwriting is sufficiently developed are they permitted to begin writing foundational Gurbani manuscripts, such as Panj Granthi and Das Granthi."
+      },
+      {
+        "title": "Supervision of students",
+        "body": "Students may write only under proper supervision.\n\nIt is mandatory to obtain the consent of a Garh Anand volunteer, a responsible scholar, or a knowledgeable religious teacher (Giani) who agrees to supervise the student.\n\nGarh Anand teaches and promotes learning through the traditional Guru–Shishya (teacher–disciple) relationship."
+      },
+      {
+        "title": "Continuous Gurbani writing (Larivaar)",
+        "body": "According to the ancient tradition, Gurbani should be written only in its continuous form (Larivaar).\n\nGarh Anand does not agree with writing Gurbani in the separated-word format (Pad Chhed).\n\nAll instruction and training in Gurbani manuscript writing at Garh Anand is therefore conducted exclusively in the Larivaar format."
+      },
+      {
+        "title": "Recognised manuscript formats",
+        "body": "Garh Anand recognises only the following traditional manuscript formats:\n\n- Panj Granthi\n- Das Granthi\n- Baee Vaaran (22 Vaaran)\n- Bhagat Bani\n- Other established traditional formats of this nature.\n\nManuscripts arranged in arbitrary or personally customised sequences are not recognised."
+      },
+      {
+        "title": "Paper quality",
+        "body": "Garh Anand uses handmade, hemp-based paper that is acid-free and archival quality.\n\nThe paper is purchased from Adil Khan (Hussain Papers) in Jaipur.\n\nOnly paper designed for long-term preservation is given preference."
+      },
+      {
+        "title": "Pens and ink",
+        "body": "For writing Gurbani, Garh Anand uses traditional pens made from reed (Kane) and bamboo.\n\nIf these are unavailable, or if the writer has significant time constraints, specially selected, high-quality fountain pens may also be used.\n\nThe ink must either be specially handmade or meet archival-quality standards.\n\nIt must have a long lifespan, not damage or deteriorate the paper, and be alcohol-free and acid-free.\n\nOnly ink meeting these requirements is preferred."
+      },
+      {
+        "title": "Binding of Pothi Sahib",
+        "body": "Garh Anand follows a specialised traditional Gurmukhi manuscript-binding method for binding Pothi Sahib.\n\nSome of its volunteers have received binding training from Pothi Seva UK, and these trained volunteers carry out the binding work.\n\nAll materials used for binding must be archival quality and acid-free, as recommended by Pothi Seva.\n\nIf Garh Anand's trained volunteers are unavailable, the binding work is carried out exclusively by volunteers from Pothi Seva."
+      },
+      {
+        "title": "Gurbani Santhiya (recitation and pronunciation training)",
+        "body": "Garh Anand gives priority to Gurbani Santhiya.\n\nIf a student has not already completed Santhiya, they are also provided with training in reading Gurbani alongside instruction in the manuscript-writing methodology."
+      },
+      {
+        "title": "Manuscript dimensions",
+        "body": "Garh Anand has standardised the size of its manuscripts at 5 × 7 inches.\n\nThis size has been selected after studying historical Pothi Sahib manuscripts and considering the convenience of writing, binding, handling, and long-term preservation."
+      },
+      {
+        "title": "Adherence to Sri Akal Takht Sahib's resolution",
+        "body": "Garh Anand fully agrees with Resolution No. 3 (Reference: A.T./149), dated 3 May 2022, issued by Sri Akal Takht Sahib.\n\nFor manuscript writing, only the following are accepted as reference texts:\n\n- The Bir published by the Shiromani Gurdwara Parbandhak Committee (SGPC).\n- The 1975 Sanchi (edition)."
+      },
+      {
+        "title": "Permission and guidelines for writing a complete Bir Sahib",
+        "body": "Garh Anand does not permit any student to write a Bir according to their personal preferences or modifications.\n\nAnyone wishing to transcribe the complete Adi Guru Granth Sahib may do so only in accordance with the guidelines issued by Sri Akal Takht Sahib.\n\nBefore beginning to write a Bir, the student must:\n\n1. Submit a written application explaining their intentions and purpose.\n2. Declare in writing that they will not make any alterations or modifications to Gurbani.\n3. Sign the declaration and submit it to Garh Anand.\n\nPermission to write the Bir will be granted only after these requirements have been fulfilled.\n\nGarh Anand commits to providing only the materials necessary for writing the Bir Sahib."
+      },
+      {
+        "title": "Proofreading and verification",
+        "body": "According to traditional practice, once a Pothi Sahib has been completed and bound, its Gurbani must undergo three rounds of proofreading and correction.\n\nAfter all three rounds have been completed, it is mandatory to have the manuscript reviewed by a Garh Anand volunteer or a responsible and knowledgeable Giani.\n\nThe manuscript must receive their approval or official seal."
+      },
+      {
+        "title": "Student registration",
+        "body": "Every student undertaking manuscript-writing training (Likhai Vidhi Santhiya) at Garh Anand must complete a Student Form.\n\nThe form includes:\n\n- Student's name.\n- Identity document details.\n- Date of commencement of Santhiya.\n- Student's signature.\n- Acknowledgement of the rules and regulations.\n- Other relevant information."
+      },
+      {
+        "title": "Student's spiritual commitment",
+        "body": "A student should have devotion and reverence towards the Guru, an inclination towards following the Guru's prescribed discipline (Rehat), and unwavering faith in the Guru."
+      },
+      {
+        "title": "Ownership and gifting or selling of completed manuscripts",
+        "body": "Once a Pothi Sahib has been completed, the writer is free to decide whether to present it to someone as a gift (Prem-Bheta) or sell it.\n\nThis decision is entirely voluntary and rests with the writer."
+      },
+      {
+        "title": "Official membership and organisational authority",
+        "body": "Garh Anand has seven principal members in its organisation. The official list of these members is published on its website.\n\nAnyone outside this list who claims to represent or act on behalf of the organisation does so at their own responsibility.\n\nIf a member is removed from or added to the organisation, the change will be officially announced on Garh Anand's website and social media platforms."
+      },
+      {
+        "title": "Unity and respect within the Sikh community",
+        "body": "Garh Anand wishes for unity and shared harmony within the Guru Panth (the Sikh community).\n\nIt respects all Sikh Sampradaye (traditional schools), Taksals (seminaries), organisations, and Jathas (religious groups)."
+      },
+      {
+        "title": "Announcements and updates",
+        "body": "Information regarding Garh Anand's activities and upcoming camps and workshops will be published through its official website and social media accounts."
+      },
+      {
+        "title": "Financial contributions and transparency",
+        "body": "Garh Anand carries out its services through the Dasvandh (traditional Sikh contribution of one-tenth of one's earnings) donated by the Sikh congregation (Sangat) and its volunteers.\n\nTo maintain transparency, details of how Dasvandh contributions are allocated and distributed are shared with donors through newsletters."
+      }
+    ]
   },
   "GalleryPage": {
     "meta_title": "Gallery | Garah Anand",
