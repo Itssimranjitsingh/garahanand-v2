@@ -1,6 +1,7 @@
 import { useTranslations } from 'next-intl';
 import Image from 'next/image';
 import { buttonStyles } from '@/components/v2/home/buttonStyles';
+import { Link } from '@/libs/I18nNavigation';
 
 export function HomeHero() {
   const t = useTranslations('HomeHero');
@@ -40,9 +41,9 @@ export function HomeHero() {
           {t('description')}
         </p>
         <div className="mt-6 flex flex-wrap justify-center gap-4 sm:mt-8">
-          <a href="#activities" className={buttonStyles.primaryDark}>
+          <Link href="/learn" className={buttonStyles.primaryDark}>
             {t('primary_cta')}
-          </a>
+          </Link>
           <a href="#about" className={buttonStyles.outlineDark}>
             {t('secondary_cta')}
           </a>

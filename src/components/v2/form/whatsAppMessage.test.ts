@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { getVolunteerWhatsAppUrl } from './volunteerMessage';
+import { getWhatsAppFormUrl } from './whatsAppMessage';
 
 const fields = [
   { name: 'name', label: 'Full name' },
@@ -8,12 +8,10 @@ const fields = [
 ];
 
 const readUrl = (data: FormData) =>
-  new URL(
-    getVolunteerWhatsAppUrl({ heading: 'Volunteer enrolment', fields, data })
-  );
+  new URL(getWhatsAppFormUrl({ heading: 'Volunteer enrolment', fields, data }));
 
-describe('getVolunteerWhatsAppUrl', () => {
-  it('addresses the volunteer WhatsApp number', () => {
+describe('getWhatsAppFormUrl', () => {
+  it('addresses the GarhAnand WhatsApp number', () => {
     const url = readUrl(new FormData());
 
     expect(`${url.origin}${url.pathname}`).toBe('https://wa.me/19097609765');

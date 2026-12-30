@@ -24,6 +24,7 @@
   "HomeNavbar": {
     "home_aria_label": "GarhAnand home",
     "brand_name": "GarhAnand",
+    "learn": "Learn",
     "activities": "Activities",
     "camps": "Camps",
     "about": "About",
@@ -46,6 +47,12 @@
     "eyebrow": "Latest news",
     "title": "Announcements",
     "read_more": "Read more"
+  },
+  "HomeLearn": {
+    "eyebrow": "Santhiya",
+    "title": "Learn to read and write Gurbani",
+    "description": "Learn Larivaar online one to one, in a workshop, or at a camp.",
+    "learn_link": "See ways to learn"
   },
   "HomeManuscripts": {
     "title": "Larivaar in the manuscripts",
@@ -638,12 +645,65 @@
       }
     ]
   },
-  "VolunteerPage": {
-    "meta_title": "Volunteer | GarhAnand",
-    "meta_description": "Join GarhAnand as a volunteer and help preserve and teach handwritten Larivaar Gurbani.",
-    "eyebrow": "Join the seva",
-    "heading": "Volunteer with us",
-    "intro": "Tell us a little about yourself and how you would like to help. A member of our team will reply to you on WhatsApp.",
+  "LearnPage": {
+    "meta_title": "Learn | GarhAnand",
+    "meta_description": "Learn Larivaar and the traditional skill of writing and reading Gurbani, online one to one, in workshops or at camps.",
+    "eyebrow": "Santhiya",
+    "heading": "Learn",
+    "intro": "Learn to read Larivaar and to write Gurbani by hand in the traditional way, online or in person.",
+    "topics_title": "What you can learn",
+    "topics": [
+      {
+        "title": "Larivaar",
+        "description": "Gurbani written as one continuous line with no gaps between words, as in the historical manuscripts. Learn what it is and how to begin reading it."
+      },
+      {
+        "title": "Gurbani writing",
+        "description": "Akharkari, the traditional skill of writing Gurmukhi letters by hand with a reed or bamboo pen."
+      },
+      {
+        "title": "Gurbani reading",
+        "description": "Santhiya in reading Gurbani, taught alongside writing if you have not done it before."
+      }
+    ],
+    "ways_title": "How you can learn",
+    "ways": [
+      {
+        "title": "Online one to one",
+        "description": "Individual online classes with a teacher, wherever in the world you live."
+      },
+      {
+        "title": "Workshops",
+        "description": "Hands-on sessions where you practise writing together with others."
+      },
+      {
+        "title": "Upcoming camps",
+        "description": "Learn and practise in sangat. Tell us you are interested and we will let you know about the next camp."
+      }
+    ],
+    "fees_title": "Fees",
+    "fees_description": "Fees differ between India and the US, and are agreed directly with your teacher. If the cost is difficult for you, tell your teacher and discuss what you can manage.",
+    "past_camps_link": "See our past camps and workshops",
+    "form_title": "Enquire on WhatsApp",
+    "form_description": "If you just want to know more, send us your question. A member of our team will reply to you on WhatsApp.",
+    "topics_label": "What you want to know about",
+    "ways_label": "Ways of learning that interest you",
+    "message_label": "Your question",
+    "message_hint": "Anything you want to know about classes, workshops, camps or fees.",
+    "sent_note": "One step left: press send in WhatsApp to send us your enquiry.",
+    "whatsapp_heading": "Learning enquiry",
+    "register_title": "Register as a student",
+    "register_description": "If you want to learn with us, complete the student application and consent form. It is a Google Form in English and Punjabi.",
+    "register_requirements_title": "What you will need",
+    "register_requirements": [
+      "A Google account, to upload your files",
+      "Your photo and a copy of your ID",
+      "Your teacher’s name and the name of the pothi you will write"
+    ],
+    "register_link": "Open the student form",
+    "rules_link": "Read the rules first"
+  },
+  "WhatsAppForm": {
     "required_note": "Fields marked * are required.",
     "name_label": "Full name",
     "age_label": "Age group",
@@ -654,6 +714,16 @@
     "email_label": "Email",
     "city_label": "City",
     "country_label": "Country",
+    "submit": "Continue on WhatsApp",
+    "submit_note": "WhatsApp opens with your details filled in, and you press send.",
+    "open_whatsapp": "WhatsApp did not open? Open it here"
+  },
+  "VolunteerPage": {
+    "meta_title": "Volunteer | GarhAnand",
+    "meta_description": "Join GarhAnand as a volunteer and help preserve and teach handwritten Larivaar Gurbani.",
+    "eyebrow": "Join the seva",
+    "heading": "Volunteer with us",
+    "intro": "Tell us a little about yourself and how you would like to help. A member of our team will reply to you on WhatsApp.",
     "interests_label": "Seva you would like to help with",
     "interests_options": [
       "Gurbani writing",
@@ -671,10 +741,7 @@
     ],
     "message_label": "Skills and message",
     "message_hint": "Any experience or skills you have, and why you would like to join.",
-    "submit": "Continue on WhatsApp",
-    "submit_note": "WhatsApp opens with your details filled in, and you press send.",
     "sent_note": "One step left: press send in WhatsApp to complete your enrolment.",
-    "open_whatsapp": "WhatsApp did not open? Open it here",
     "whatsapp_heading": "Volunteer enrolment"
   },
   "GalleryPage": {
