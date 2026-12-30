@@ -40,6 +40,127 @@
     "primary_cta": "Begin Learning",
     "secondary_cta": "Our Mission"
   },
+  "HomeManuscripts": {
+    "title": "Larivaar in the manuscripts",
+    "description": "Before print, Gurbani was copied by hand, one letter after another with no gaps between words. Select a page to see the writing up close.",
+    "see_more": "See more manuscripts"
+  },
+  "Manuscripts": {
+    "enlarge": "Enlarge: {title}",
+    "close": "Close",
+    "source": "Source: {name}",
+    "items": {
+      "illuminated": {
+        "title": "Illuminated page",
+        "description": "A flowing, joined hand, framed by painted arches and flowers."
+      },
+      "sahaskriti": {
+        "title": "Salok Sahaskriti",
+        "description": "Facing pages headed Mahalla 1 and Mahalla 5, every line running unbroken."
+      },
+      "japji_opening": {
+        "title": "Opening of Japji Sahib",
+        "description": "The Mool Mantar and first verses, set within gold and floral borders."
+      },
+      "fresco": {
+        "title": "Bhai Gurdas Ji writing",
+        "description": "Look closely: the words painted beside him are in Larivaar too."
+      },
+      "painting": {
+        "title": "Reading the Granth",
+        "description": "A reader in Jalandhar, with two women listening."
+      },
+      "japji_gold": {
+        "title": "Japji Sahib on gold",
+        "description": "The opening verses, written over gold within a border of blue and flowers."
+      },
+      "japji_arch": {
+        "title": "Japji Sahib beneath a floral arch",
+        "description": "The Mool Mantar and opening verses, on a page that was later repaired."
+      },
+      "japji_plain": {
+        "title": "Japji Sahib in black ink",
+        "description": "A plain page with ruled margins and a long stroke sweeping over Ik Onkar."
+      },
+      "burhanpur_beed": {
+        "title": "Burhanpur Brahmpuri Beed",
+        "description": "The Mool Mantar in gold on blue, above the first verses of Japji Sahib."
+      },
+      "satto_wali_gali_beed": {
+        "title": "Satto Wali Gali Beed",
+        "description": "Japji Sahib in eight-sided frames across two facing pages."
+      },
+      "so_dar": {
+        "title": "So Dar",
+        "description": "The close of Japji Sahib, followed by So Dar in Raag Asa."
+      },
+      "siri_raag": {
+        "title": "Siri Raag",
+        "description": "The opening of Siri Raag, Mahalla 1."
+      },
+      "asa_di_vaar": {
+        "title": "Asa di Vaar",
+        "description": "Facing pages in gold and blue, with headings in red."
+      },
+      "anand_sahib": {
+        "title": "Anand Sahib",
+        "description": "Raag Ramkali, Mahalla 3, framed by blue and gold chevrons."
+      },
+      "nitnem_pothi": {
+        "title": "Nitnem pothi",
+        "description": "The end of Anand Sahib, with strokes trailing into the margin."
+      },
+      "jaap_arch": {
+        "title": "Jaap Sahib beneath a painted arch",
+        "description": "The opening verses, on a page patched and preserved over time."
+      },
+      "jaap_circle": {
+        "title": "Jaap Sahib in a golden circle",
+        "description": "The opening verses, surrounded by large painted flowers."
+      },
+      "jaap_lotus": {
+        "title": "Jaap Sahib with a flower border",
+        "description": "Headings and verse numbers in red, with gold between the lines."
+      },
+      "zafarnama_gurmukhi": {
+        "title": "Zafarnama in Gurmukhi",
+        "description": "Persian verse written in Gurmukhi letters, with no gaps between words."
+      },
+      "zafarnama_persian": {
+        "title": "Zafarnama in Persian script",
+        "description": "The same opening lines in Persian letters, set in two columns."
+      },
+      "bhagauti": {
+        "title": "Verses in praise of Bhagauti",
+        "description": "Closely written lines, with headings and verse marks in red."
+      },
+      "patna_misl": {
+        "title": "A dated page",
+        "description": "It records that the writing began on a Sunday in Sammat 1821."
+      },
+      "guru_amar_das": {
+        "title": "Guru Amar Das Ji",
+        "description": "A wall painting marked with the numeral 3, for the third Guru."
+      },
+      "lotus": {
+        "title": "The Gurus in a lotus",
+        "description": "Scenes set in the petals, with names written in Gurmukhi."
+      },
+      "open_pothi": {
+        "title": "An open pothi",
+        "description": "A painting with a handwritten pothi open on a low stand."
+      }
+    }
+  },
+  "ManuscriptsPage": {
+    "meta_title": "Handwritten manuscripts — GarhAnand",
+    "meta_description": "Old handwritten Gurbani pothis and beeds in Larivaar, with paintings from the same tradition.",
+    "heading": "Handwritten manuscripts",
+    "intro": "Pages copied by hand in Larivaar, from plain ink to gold. Select any picture to see it up close.",
+    "gurbani_heading": "Gurbani pothis and beeds",
+    "dasam_granth_heading": "Sri Dasam Granth",
+    "paintings_heading": "Paintings"
+  },
   "HomeLarivaar": {
     "eyebrow": "Core Feature",
     "title": "Experience Larivaar",
