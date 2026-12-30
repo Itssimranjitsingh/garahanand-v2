@@ -5,7 +5,6 @@ import { HomeCamps } from '@/components/v2/home/HomeCamps';
 import { HomeFooter } from '@/components/v2/home/HomeFooter';
 import { HomeHero } from '@/components/v2/home/HomeHero';
 import { HomeLarivaar } from '@/components/v2/home/HomeLarivaar';
-import { HomeMissions } from '@/components/v2/home/HomeMissions';
 import { HomeNavbar } from '@/components/v2/home/HomeNavbar';
 import { HomeSeva } from '@/components/v2/home/HomeSeva';
 import { HomeTeacher } from '@/components/v2/home/HomeTeacher';
@@ -36,7 +35,6 @@ export default async function HomePage(props: Props) {
         <HomeHero />
         <HomeLarivaar />
         <HomeActivities />
-        <HomeMissions />
         <HomeCamps />
         <HomeTeacher />
         <HomeSeva />

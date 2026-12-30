@@ -13,7 +13,6 @@ export function HomeNavbar() {
   const navLinks = [
     { label: t('learn'), href: '/v2#learn' },
     { label: t('activities'), href: '/v2#activities' },
-    { label: t('missions'), href: '/v2#missions' },
     { label: t('camps'), href: '/v2#camps' },
     { label: t('about'), href: '/v2#about' },
     { label: t('blog'), href: '/v2/blog' },
