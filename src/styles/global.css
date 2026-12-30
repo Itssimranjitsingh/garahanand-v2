@@ -27,6 +27,7 @@
   --color-gold: #cfa755;
   --color-gold-light: #ecd9ae;
   --color-rust: #7b2316;
+  --color-vermilion: #9a3322;
   --leading-display: 1.12;
   --tracking-display: -0.015em;
 }
@@ -34,7 +35,7 @@
 @layer base {
   /** Main site pages only (`data-design="v2"`). Keeps anchored sections clear of the sticky navbar. */
   html:has([data-design='v2']) {
-    scroll-padding-top: 4.5rem;
+    scroll-padding-top: 4.875rem;
   }
 
   /** Punjabi pages use the handwritten Riyasti font (`--font-puratan` is the alternative); the other languages keep Noto for Gurmukhi. */
@@ -209,9 +210,9 @@
     background-blend-mode: multiply;
   }
 
-  /** Red and lapis margin lines ruled down both sides of the text, as on a handwritten folio. */
+  /** Red, black and red margin lines ruled down both sides of the text, as on a handwritten folio. */
   .ruled-margins {
-    --margin-inset: max(4px, calc(50% - 600px));
+    --margin-inset: max(2px, calc(50% - 600px));
     position: relative;
   }
 
@@ -220,17 +221,24 @@
     content: '';
     position: absolute;
     inset-block: 0;
+    width: 9px;
+    background: linear-gradient(
+      to right,
+      var(--color-vermilion) 2px,
+      transparent 2px 4px,
+      var(--color-charcoal) 4px 5px,
+      transparent 5px 7px,
+      var(--color-vermilion) 7px
+    );
     pointer-events: none;
   }
 
   .ruled-margins::before {
-    inset-inline: var(--margin-inset);
-    border-inline: 1px solid rgb(51 70 106 / 0.7);
+    left: var(--margin-inset);
   }
 
   .ruled-margins::after {
-    inset-inline: calc(var(--margin-inset) + 3px);
-    border-inline: 5px double rgb(123 35 22 / 0.75);
+    right: var(--margin-inset);
   }
 
   /** Gold scallops on lapis, after the border of an illuminated Japji Sahib. */

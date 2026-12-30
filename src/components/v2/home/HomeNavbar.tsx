@@ -25,7 +25,7 @@ export function HomeNavbar() {
   };
 
   return (
-    <nav className="aged-paper sticky top-0 z-50 border-b-4 border-double border-rust/70 bg-paper-aged text-charcoal">
+    <nav className="aged-paper sticky top-0 z-50 border-b-6 border-double border-vermilion bg-paper-aged text-charcoal">
       <div className="mx-auto flex h-18 max-w-[1200px] items-center gap-3 px-5 sm:px-8">
         <Link
           href="/"
@@ -46,7 +46,7 @@ export function HomeNavbar() {
 
         <ul
           id={MENU_ID}
-          className={`${isMenuOpen ? 'flex' : 'hidden'} absolute inset-x-0 top-full max-h-[calc(100dvh-4.5rem)] flex-col overflow-y-auto border-b border-charcoal/20 bg-paper-aged px-5 pt-2 pb-6 sm:px-8 lg:static lg:flex lg:flex-row lg:items-center lg:gap-6 lg:overflow-visible lg:border-0 lg:bg-transparent lg:p-0`}
+          className={`${isMenuOpen ? 'flex' : 'hidden'} absolute inset-x-0 top-full max-h-[calc(100dvh-4.875rem)] flex-col overflow-y-auto border-b border-charcoal/20 bg-paper-aged px-5 pt-2 pb-6 sm:px-8 lg:static lg:flex lg:flex-row lg:items-center lg:gap-6 lg:overflow-visible lg:border-0 lg:bg-transparent lg:p-0`}
         >
           {navLinks.map((link) => (
             <li key={link.href}>
