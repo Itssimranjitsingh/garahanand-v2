@@ -40,7 +40,7 @@ export function HomeHero() {
           {t('description')}
         </p>
         <div className="mt-6 flex flex-wrap justify-center gap-4 sm:mt-8">
-          <a href="#learn" className={buttonStyles.primaryDark}>
+          <a href="#activities" className={buttonStyles.primaryDark}>
             {t('primary_cta')}
           </a>
           <a href="#about" className={buttonStyles.outlineDark}>

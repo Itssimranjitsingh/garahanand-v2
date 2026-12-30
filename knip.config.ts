@@ -8,6 +8,7 @@ const config: KnipConfig = {
     'src/types/I18n.ts',
     'tests/**/*.ts',
     'design system/**',
+    'src/components/v2/home/HomeLarivaar.tsx', // Hidden from the homepage for now
   ],
   // Dependencies to ignore during analysis
   ignoreDependencies: [

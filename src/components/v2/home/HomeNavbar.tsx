@@ -11,7 +11,6 @@ const MENU_ID = 'home-navbar-menu';
 export function HomeNavbar() {
   const t = useTranslations('HomeNavbar');
   const navLinks = [
-    { label: t('learn'), href: '/#learn' },
     { label: t('activities'), href: '/#activities' },
     { label: t('camps'), href: '/#camps' },
     { label: t('about'), href: '/#about' },

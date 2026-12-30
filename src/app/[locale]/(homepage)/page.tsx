@@ -5,7 +5,6 @@ import { HomeAnnouncements } from '@/components/v2/home/HomeAnnouncements';
 import { HomeCamps } from '@/components/v2/home/HomeCamps';
 import { HomeFooter } from '@/components/v2/home/HomeFooter';
 import { HomeHero } from '@/components/v2/home/HomeHero';
-import { HomeLarivaar } from '@/components/v2/home/HomeLarivaar';
 import { HomeManuscripts } from '@/components/v2/home/HomeManuscripts';
 import { HomeNavbar } from '@/components/v2/home/HomeNavbar';
 import { HomeSeva } from '@/components/v2/home/HomeSeva';
@@ -49,7 +48,6 @@ export default async function HomePage(props: Props) {
           <HomeAnnouncements announcements={announcements} />
         ) : null}
         <HomeManuscripts />
-        <HomeLarivaar />
         <HomeActivities />
         <HomeCamps />
         <HomeTeacher />
