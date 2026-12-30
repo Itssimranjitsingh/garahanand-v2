@@ -29,7 +29,9 @@
     "about": "About",
     "blog": "Blog",
     "team": "Team",
-    "seva": "Seva"
+    "seva": "Seva",
+    "open_menu": "Open menu",
+    "close_menu": "Close menu"
   },
   "HomeHero": {
     "satgur_prasad_image_alt": "Ik Onkar and Satgur Prasad in Gurmukhi calligraphy",
@@ -115,7 +117,10 @@
         "title": "Hover to Learn",
         "description": "Pause on any word to see its transliteration and meaning. Learning through encounter, not memorisation."
       }
-    ]
+    ],
+    "select_description": "The Guru Granth Sahib was originally composed in continuous, unspaced script. Toggle between Larivaar and Pad Ched to experience both forms. Select any word to reveal its meaning.",
+    "select_card_title": "Select to learn",
+    "select_card_description": "Select any word to see its transliteration and meaning. Learning through encounter, not memorisation."
   },
   "HomeActivities": {
     "eyebrow": "Core Activities",
@@ -143,7 +148,8 @@
         "description": "Running online book clubs and one-to-one Akharkaari classes for Sikhs learning from around the world.",
         "gallery_title": "Online Learning Photos"
       }
-    ]
+    ],
+    "view_photos": "View {count} photos"
   },
   "HomeMissions": {
     "eyebrow": "Upcoming Missions",

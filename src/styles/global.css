@@ -6,9 +6,49 @@
   --font-heading: var(--font-playfair), ui-serif, Georgia, serif;
   --font-body: var(--font-eb-garamond), ui-serif, Georgia, serif;
   --font-gurmukhi: var(--font-noto-gurmukhi), 'Noto Serif Gurmukhi', serif;
+  --font-display:
+    var(--font-cormorant), var(--font-noto-gurmukhi), Georgia, serif;
+}
+
+/** GarhAnand v2 palette. `bronze` and `moss` are the text-safe shades of gold and sage on light surfaces. */
+@theme {
+  --color-deep: #0a1e1e;
+  --color-primary: #0f2a2a;
+  --color-raised: #163535;
+  --color-sand: #eae3d5;
+  --color-cream: #f5f1e8;
+  --color-pine: #1a2e2e;
+  --color-gold: #c2a36b;
+  --color-bronze: #755721;
+  --color-sage: #7faf9b;
+  --color-sage-light: #8fbfab;
+  --color-moss: #3a6453;
+  --leading-display: 1.12;
+  --tracking-display: -0.015em;
 }
 
 @layer base {
+  /** GarhAnand v2 pages only (`data-design="v2"`). Keeps anchored sections clear of the sticky navbar. */
+  html:has([data-design='v2']) {
+    scroll-padding-top: 4.5rem;
+  }
+
+  html:has(dialog[open]) {
+    overflow: hidden;
+  }
+
+  /** Indic scripts need room for vowel signs, and have no true italics. */
+  html:is([lang='pa'], [lang='hi']) [data-design='v2'] {
+    --leading-display: 1.4;
+    --tracking-display: 0;
+    font-synthesis-style: none;
+  }
+
+  [data-design='v2'] :focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+  }
+
   /**
    * Typography: Playfair (headings), EB Garamond (body). Punjabi (`lang="pa"`): Noto Serif Gurmukhi sitewide.
    * Paper texture: DESIGN_SYSTEM.md.

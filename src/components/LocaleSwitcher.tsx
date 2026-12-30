@@ -5,12 +5,20 @@ import type { ChangeEventHandler } from 'react';
 import { usePathname, useRouter } from '@/libs/I18nNavigation';
 import { routing } from '@/libs/I18nRouting';
 
-export const LocaleSwitcher = (props: { tone?: 'light' | 'dark' }) => {
+/** Each language is named in its own script so readers can always find theirs. */
+const LOCALE_NAMES: Record<string, string> = {
+  en: 'English',
+  hi: 'हिन्दी',
+  pa: 'ਪੰਜਾਬੀ',
+};
+
+export const LocaleSwitcher = (props: { tone?: 'light' | 'dark' | 'v2' }) => {
   const t = useTranslations('LocaleSwitcher');
   const router = useRouter();
   const pathname = usePathname();
   const locale = useLocale();
   const isDark = props.tone === 'dark';
+  const isV2 = props.tone === 'v2';
 
   const handleChange: ChangeEventHandler<HTMLSelectElement> = (event) => {
     const newLocale = event.target.value;
@@ -27,7 +35,11 @@ export const LocaleSwitcher = (props: { tone?: 'light' | 'dark' }) => {
     <select
       defaultValue={locale}
       onChange={handleChange}
-      className="border border-gray-300 font-medium focus:outline-hidden focus-visible:ring-3"
+      className={
+        isV2
+          ? 'min-h-11 cursor-pointer rounded-sm border border-cream/30 bg-deep px-2 text-base text-cream transition-colors duration-300 hover:border-cream/60'
+          : 'border border-gray-300 font-medium focus:outline-hidden focus-visible:ring-3'
+      }
       style={
         isDark
           ? {
@@ -41,7 +53,7 @@ export const LocaleSwitcher = (props: { tone?: 'light' | 'dark' }) => {
     >
       {routing.locales.map((elt) => (
         <option key={elt} value={elt}>
-          {elt.toUpperCase()}
+          {(isV2 ? LOCALE_NAMES[elt] : undefined) ?? elt.toUpperCase()}
         </option>
       ))}
     </select>

@@ -9,7 +9,21 @@ test.describe('Visual testing', () => {
 
       await expect(
         page.getByRole('heading', {
-          name: 'Sacred history, thoughtfully shared',
+          name: 'Return to the Unbroken Word of the Guru',
+        })
+      ).toBeVisible();
+
+      await takeSnapshot(page, testInfo);
+    });
+
+    test('should take screenshot of the v2 homepage', async ({
+      page,
+    }, testInfo) => {
+      await page.goto('/v2');
+
+      await expect(
+        page.getByRole('heading', {
+          name: 'Return to the Unbroken Word of the Guru',
         })
       ).toBeVisible();
 
@@ -61,7 +75,7 @@ test.describe('Visual testing', () => {
 
       await expect(
         page.getByRole('heading', {
-          name: 'ਪਵਿੱਤਰ ਇਤਿਹਾਸ, ਸੋਚ-ਸਮਝ ਕੇ ਸਾਂਝਾ',
+          name: 'ਗੁਰੂ ਦੇ ਅਟੁੱਟ ਸ਼ਬਦ ਵਲ ਵਾਪਸ ਆਓ',
         })
       ).toBeVisible();
 
