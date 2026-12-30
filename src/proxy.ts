@@ -50,10 +50,11 @@ export default async function proxy(
 
   // Clerk keyless mode doesn't work with i18n, this is why we need to run the middleware conditionally
   if (isAuthPage(request) || isProtectedRoute(request)) {
-    return clerkMiddleware(async (auth, req) => {
+    return await clerkMiddleware(async (auth, req) => {
       if (isProtectedRoute(req)) {
-        const locale =
-          req.nextUrl.pathname.match(/(\/.*)\/dashboard/)?.at(1) ?? '';
+        // oxlint-disable-next-line prefer-named-capture-group -- Named groups need a newer TypeScript target.
+        const localeMatch = /(\/.*)\/dashboard/u.exec(req.nextUrl.pathname);
+        const locale = localeMatch?.at(1) ?? '';
 
         const signInUrl = new URL(`${locale}/sign-in`, req.url);
 

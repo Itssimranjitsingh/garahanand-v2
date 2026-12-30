@@ -4,7 +4,6 @@ import {
   isPaperTextureFile,
   paperTextureDisplayId,
 } from './PaperTexture';
-import type { PaperTextureFile } from './PaperTexture';
 
 describe('PaperTexture', () => {
   describe('isPaperTextureFile', () => {
@@ -22,12 +21,8 @@ describe('PaperTexture', () => {
 
   describe('paperTextureDisplayId', () => {
     it('strips the shared suffix from filenames', () => {
-      expect(
-        paperTextureDisplayId('01_paper_texture.jpg' as PaperTextureFile)
-      ).toBe('01');
-      expect(
-        paperTextureDisplayId('189_paper_texture.jpg' as PaperTextureFile)
-      ).toBe('189');
+      expect(paperTextureDisplayId('01_paper_texture.jpg')).toBe('01');
+      expect(paperTextureDisplayId('189_paper_texture.jpg')).toBe('189');
     });
   });
 });

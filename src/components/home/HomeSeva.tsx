@@ -272,6 +272,7 @@ export function HomeSeva() {
               type="button"
               role="switch"
               aria-checked={monthly}
+              aria-label={t('monthly_label')}
               onClick={() => {
                 setMonthly(!monthly);
               }}

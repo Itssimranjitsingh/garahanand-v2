@@ -9,7 +9,7 @@ test.describe('I18n', () => {
 
       await expect(
         page.getByRole('heading', {
-          name: 'Sacred history, thoughtfully shared',
+          name: 'Return to the Unbroken Word of the Guru',
         })
       ).toBeVisible();
 
@@ -17,7 +17,7 @@ test.describe('I18n', () => {
 
       await expect(
         page.getByRole('heading', {
-          name: 'पवित्र इतिहास, विचारपूर्वक प्रस्तुत',
+          name: 'गुरु के अविरल शब्द की ओर लौटें',
         })
       ).toBeVisible();
     });
@@ -31,7 +31,7 @@ test.describe('I18n', () => {
 
       await expect(
         page.getByRole('heading', {
-          name: 'ਪਵਿੱਤਰ ਇਤਿਹਾਸ, ਸੋਚ-ਸਮਝ ਕੇ ਸਾਂਝਾ',
+          name: 'ਗੁਰੂ ਦੇ ਅਟੁੱਟ ਸ਼ਬਦ ਵਲ ਵਾਪਸ ਆਓ',
         })
       ).toBeVisible();
     });
@@ -45,7 +45,7 @@ test.describe('I18n', () => {
 
       await page.goto('/hi/sign-in');
 
-      await expect(page.getByText(/ईमेल/)).toBeVisible();
+      await expect(page.getByText(/ईमेल/u)).toBeVisible();
     });
   });
 });

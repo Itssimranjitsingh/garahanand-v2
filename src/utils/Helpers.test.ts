@@ -15,7 +15,7 @@ describe('Helpers', () => {
       const url = '/random-url';
       const locale = 'hi';
 
-      expect(getI18nPath(url, locale)).toMatch(/^\/hi/);
+      expect(getI18nPath(url, locale)).toMatch(/^\/hi/u);
     });
   });
 });

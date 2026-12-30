@@ -24,6 +24,7 @@ export const PaperTextureSwitcher = () => {
       PAPER_TEXTURE_DATA_ATTR
     );
     if (fromDom && isPaperTextureFile(fromDom)) {
+      // oxlint-disable-next-line react/set-state-in-effect -- The stored texture is only known in the browser, after hydration.
       setTexture(fromDom);
     }
   }, []);

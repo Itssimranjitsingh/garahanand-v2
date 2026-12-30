@@ -77,7 +77,7 @@ export function HomeNavbar() {
             width: 48,
             objectFit: 'contain',
           }}
-          priority
+          preload
         />
         <span style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
           <span style={{ color: '#C2A36B', fontSize: 22 }}>ੴ</span>

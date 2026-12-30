@@ -14,17 +14,17 @@ test.describe('Sanity', () => {
 
       await expect(
         page.getByRole('heading', {
-          name: 'Sacred history, thoughtfully shared',
+          name: 'Return to the Unbroken Word of the Guru',
         })
       ).toBeVisible();
     });
 
     test('should navigate to the about page', async ({ page }) => {
-      await page.goto('/');
+      await page.goto('/v1');
 
       await page.getByRole('link', { name: 'About' }).click();
 
-      await expect(page).toHaveURL(/about$/);
+      await expect(page).toHaveURL(/about$/u);
 
       await expect(
         page.getByText('Garah Anand is a space dedicated', { exact: false })
@@ -32,14 +32,14 @@ test.describe('Sanity', () => {
     });
 
     test('should navigate to the portfolio page', async ({ page }) => {
-      await page.goto('/');
+      await page.goto('/v1');
 
       await page.getByRole('link', { name: 'Portfolio' }).click();
 
-      await expect(page).toHaveURL(/portfolio$/);
+      await expect(page).toHaveURL(/portfolio$/u);
 
       await expect(
-        page.locator('main').getByRole('link', { name: /^Story / })
+        page.locator('main').getByRole('link', { name: /^Story /u })
       ).toHaveCount(6);
     });
   });

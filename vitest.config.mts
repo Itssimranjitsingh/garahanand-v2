@@ -25,7 +25,7 @@ export default defineConfig({
         extends: true,
         test: {
           name: 'ui',
-          include: ['**/*.test.tsx', 'src/hooks/**/*.test.ts'],
+          include: ['src/**/*.test.tsx', 'src/hooks/**/*.test.ts'],
           browser: {
             enabled: true,
             headless: true,

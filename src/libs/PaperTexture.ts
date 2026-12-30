@@ -51,7 +51,7 @@ export function paperTextureDisplayId(file: PaperTextureFile): string {
 }
 
 /**
- * Builds an inline script for `next/script` `beforeInteractive`: applies stored texture to `document.documentElement`
+ * Builds an inline script that applies the stored texture to `document.documentElement`
  * before paint. Unknown `localStorage` values are ignored.
  *
  * @returns Minified script source.

@@ -39,7 +39,7 @@ export default async function V1IndexPage(props: IndexPageProps) {
           fill
           sizes="(max-width: 768px) 100vw, 24rem"
           className="object-contain object-center invert"
-          priority
+          preload
         />
       </figure>
       <h2 className="text-2xl font-bold">{t('index_section_title')}</h2>

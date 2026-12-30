@@ -25,7 +25,7 @@ export const BaseTemplate = (props: {
                 height={112}
                 sizes="(max-width: 640px) 96px, 112px"
                 className="h-24 w-24 object-contain sm:h-28 sm:w-28"
-                priority
+                preload
               />
             </Link>
             <div className="min-w-0 text-center sm:text-left">
@@ -57,6 +57,7 @@ export const BaseTemplate = (props: {
 
         <footer className="border-t border-gray-300 py-8 text-center text-sm">
           {t('footer_text', {
+            // oxlint-disable-next-line react/purity -- The year only needs to be current when the page renders.
             year: new Date().getFullYear(),
             name: AppConfig.name,
           })}

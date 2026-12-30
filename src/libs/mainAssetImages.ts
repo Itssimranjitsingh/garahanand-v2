@@ -1,7 +1,7 @@
 import { readdirSync } from 'node:fs';
-import { join } from 'node:path';
+import path from 'node:path';
 
-const IMAGE_EXT = /\.(jpe?g|png|gif|webp)$/i;
+const IMAGE_EXT = /\.(?:jpe?g|png|gif|webp)$/iu;
 
 export type MainAssetImage = {
   filename: string;
@@ -16,7 +16,7 @@ export type MainAssetImage = {
  * @returns Filenames and public URL paths for each image.
  */
 export function getMainAssetImages(): MainAssetImage[] {
-  const dir = join(process.cwd(), 'public', 'assets', 'main');
+  const dir = path.join(process.cwd(), 'public', 'assets', 'main');
   const names = readdirSync(dir, { withFileTypes: true })
     .filter((d) => d.isFile())
     .map((d) => d.name)

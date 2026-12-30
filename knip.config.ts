@@ -14,10 +14,6 @@ const config: KnipConfig = {
     '@commitlint/types',
     '@clerk/shared',
     '@swc/helpers', // Avoid error in CI: "`npm ci` can only install packages when your package.json and package-lock.json or npm-shrinkwrap.json are in sync."
-    'oxfmt',
-    'oxlint-tsgolint',
-    'postcss',
-    'vite',
   ],
   // Binaries to ignore during analysis
   ignoreBinaries: [
@@ -25,7 +21,7 @@ const config: KnipConfig = {
     'dotenv', // Used in .github/workflows/checkly.yml via npx dotenv
   ],
   compilers: {
-    css: (text: string) => [...text.matchAll(/(?<=@)import[^;]+/g)].join('\n'),
+    css: (text: string) => [...text.matchAll(/(?<=@)import[^;]+/gu)].join('\n'),
   },
 };
 

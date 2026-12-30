@@ -48,7 +48,9 @@ describe('Base template', () => {
         </NextIntlClientProvider>
       );
 
-      await expect.element(page.getByText(/© \d{4} Garah Anand/)).toBeVisible();
+      await expect
+        .element(page.getByText(/© \d{4} Garah Anand/u))
+        .toBeVisible();
     });
   });
 });

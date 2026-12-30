@@ -93,7 +93,7 @@ export function HomeHero() {
             alt={t('satgur_prasad_image_alt')}
             fill
             sizes="(max-width: 768px) 100vw, 24rem"
-            priority
+            preload
             style={{
               objectFit: 'contain',
               objectPosition: 'center',

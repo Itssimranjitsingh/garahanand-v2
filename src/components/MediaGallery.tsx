@@ -39,9 +39,6 @@ export const MediaGallery = (props: { images: readonly MainAssetImage[] }) => {
   };
 
   useEffect(() => {
-    if (!activeFilename) {
-      return;
-    }
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') {
         setActiveFilename(null);
@@ -51,7 +48,7 @@ export const MediaGallery = (props: { images: readonly MainAssetImage[] }) => {
     return () => {
       document.removeEventListener('keydown', onKey);
     };
-  }, [activeFilename]);
+  }, []);
 
   return (
     <>
@@ -85,6 +82,7 @@ export const MediaGallery = (props: { images: readonly MainAssetImage[] }) => {
       {active ? (
         <div
           className="fixed inset-0 z-50 flex items-center justify-center p-4"
+          // oxlint-disable-next-line jsx-a11y/prefer-tag-over-role -- Custom lightbox that closes on Escape and backdrop click.
           role="dialog"
           aria-modal="true"
           aria-label={t('lightbox_label')}
@@ -112,7 +110,7 @@ export const MediaGallery = (props: { images: readonly MainAssetImage[] }) => {
                 fill
                 sizes="100vw"
                 className="object-contain"
-                priority
+                preload
               />
             </div>
             <p className="max-w-full truncate text-center text-base text-stone-100">

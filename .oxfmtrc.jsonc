@@ -20,7 +20,7 @@
   "tabWidth": 2,
   "trailingComma": "es5",
   "useTabs": false,
-  "ignorePatterns": ["migrations/*", "*.md"],
+  "ignorePatterns": ["migrations/*", "*.md", "design system/ui_kits/**"],
   "sortTailwindcss": {
     "stylesheet": "src/styles/global.css"
   },

@@ -227,6 +227,7 @@ export function HomeTeacher() {
         <div
           aria-labelledby="jathedar-modal-title"
           aria-modal="true"
+          // oxlint-disable-next-line jsx-a11y/prefer-tag-over-role -- Existing modal keeps its own backdrop and close handling.
           role="dialog"
           style={{
             position: 'fixed',

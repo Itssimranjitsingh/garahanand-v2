@@ -29,7 +29,7 @@ const components: PortableTextComponents = {
     link: (props) => {
       const hrefRaw = props.value?.href;
       const href = typeof hrefRaw === 'string' ? hrefRaw : '#';
-      const external = /^https?:\/\//.test(href);
+      const external = /^https?:\/\//u.test(href);
       return (
         <a
           href={href}

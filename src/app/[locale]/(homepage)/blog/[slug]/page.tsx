@@ -205,7 +205,7 @@ export default async function BlogPostPage(props: BlogPostPageProps) {
                   <Image
                     alt={imageAlt}
                     height={630}
-                    priority
+                    preload
                     src={hero}
                     width={1200}
                     sizes="(max-width: 768px) 100vw, 60rem"

@@ -252,6 +252,7 @@ export function HomeFooter() {
               letterSpacing: '0.03em',
             }}
           >
+            {/* oxlint-disable-next-line react/purity -- The year only needs to be current when the page renders. */}
             {t('copyright', { year: new Date().getFullYear() })}
           </div>
           <div
