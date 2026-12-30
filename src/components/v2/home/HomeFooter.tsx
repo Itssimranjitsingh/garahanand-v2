@@ -53,8 +53,9 @@ export function HomeFooter() {
   const t = useTranslations('HomeFooter');
 
   return (
-    <footer id="contact" className="bg-gold-light py-14 text-charcoal md:py-20">
-      <div className="mx-auto max-w-[1200px] px-5 sm:px-8">
+    <footer id="contact" className="aged-paper bg-paper-aged text-charcoal">
+      <div aria-hidden className="illuminated-band" />
+      <div className="mx-auto max-w-[1200px] px-5 py-14 sm:px-8 md:py-20">
         <div className="grid gap-12 md:grid-cols-[1.6fr_1fr_auto] md:gap-16">
           <div>
             <div className="flex items-center gap-4 font-display text-3xl">
@@ -102,7 +103,7 @@ export function HomeFooter() {
                   target="_blank"
                   rel="noreferrer noopener"
                   aria-label={item.label}
-                  className="flex size-11 items-center justify-center rounded-full bg-slate text-paper transition-colors duration-300 hover:bg-ink"
+                  className="flex size-11 items-center justify-center rounded-full bg-lapis text-paper transition-colors duration-300 hover:bg-ink"
                 >
                   {item.icon}
                 </a>

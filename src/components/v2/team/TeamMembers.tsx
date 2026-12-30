@@ -20,7 +20,7 @@ function MemberPortrait(props: { member: TeamMember }) {
     return (
       <span
         aria-hidden
-        className="flex aspect-4/5 w-full items-center justify-center rounded-sm bg-slate font-display text-3xl text-gold-light"
+        className="plate flex aspect-4/5 w-full items-center justify-center rounded-sm bg-lapis font-display text-3xl text-gold-light"
       >
         {getInitials(props.member.name)}
       </span>
@@ -34,7 +34,7 @@ function MemberPortrait(props: { member: TeamMember }) {
       width={480}
       height={600}
       sizes="200px"
-      className="aspect-4/5 w-full rounded-sm object-cover object-top"
+      className="plate aspect-4/5 w-full rounded-sm object-cover object-top"
     />
   );
 }
@@ -72,7 +72,7 @@ function MemberCard(props: { member: TeamMember; onOpen: () => void }) {
             props.member.name
           )}
         </h2>
-        <p className="mt-1 text-lg text-slate">
+        <p className="mt-1 text-lg text-lapis">
           <MemberSubtitle member={props.member} />
         </p>
         {props.member.summary ? (
@@ -127,7 +127,7 @@ export function TeamMembers() {
               >
                 {selectedMember.name}
               </h2>
-              <p className="mt-2 text-lg text-slate">
+              <p className="mt-2 text-lg text-lapis">
                 <MemberSubtitle member={selectedMember} />
               </p>
               {selectedMember.phone ? (

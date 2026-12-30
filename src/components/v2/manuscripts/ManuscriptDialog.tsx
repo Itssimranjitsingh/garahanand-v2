@@ -44,7 +44,7 @@ export function ManuscriptDialog(props: {
         className="mx-auto mt-6 rounded-sm"
       />
       {credit ? (
-        <p className="mt-4 text-base text-slate">
+        <p className="mt-4 text-base text-lapis">
           {t('source', { name: credit })}
         </p>
       ) : null}

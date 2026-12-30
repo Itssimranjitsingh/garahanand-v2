@@ -24,7 +24,7 @@ export function ManuscriptButton(props: {
         width={width}
         height={height}
         sizes={props.sizes}
-        className="w-full rounded-sm"
+        className="plate w-full rounded-sm"
       />
     </button>
   );

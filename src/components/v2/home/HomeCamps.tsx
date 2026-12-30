@@ -45,7 +45,7 @@ function CampYear(props: {
             {names.join(' · ')}
           </p>
         </div>
-        <p className="flex items-center gap-4 text-lg text-slate">
+        <p className="flex items-center gap-4 text-lg text-lapis">
           {props.count}
           <svg
             aria-hidden
@@ -60,7 +60,7 @@ function CampYear(props: {
         {props.camps.map((camp) => (
           <li key={getCampKey(camp)}>
             <p className="font-display text-2xl leading-display">{camp.name}</p>
-            <p className="mt-1 text-lg text-slate">{camp.detail}</p>
+            <p className="mt-1 text-lg text-lapis">{camp.detail}</p>
           </li>
         ))}
       </ul>
@@ -83,7 +83,6 @@ export async function HomeCamps() {
   return (
     <HomeSection id="camps" tone="light">
       <SectionHeading
-        tone="light"
         eyebrow={t('eyebrow')}
         title={t('title')}
         description={t('description', { count: total })}

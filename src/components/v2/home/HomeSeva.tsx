@@ -89,11 +89,11 @@ function AmountPicker() {
             setIsMonthly(!isMonthly);
           }}
           className={`h-7 w-12 shrink-0 cursor-pointer rounded-full p-1 transition-colors duration-300 ${
-            isMonthly ? 'bg-slate' : 'bg-charcoal/45'
+            isMonthly ? 'bg-lapis' : 'bg-charcoal/45'
           }`}
         >
           <span
-            className={`block size-5 rounded-full bg-white transition-transform duration-300 ${
+            className={`block size-5 rounded-full bg-vellum transition-transform duration-300 ${
               isMonthly ? 'translate-x-5' : ''
             }`}
           />
@@ -229,7 +229,7 @@ export function HomeSeva() {
           </Link>
         </div>
 
-        <div className="space-y-8 rounded-sm bg-white px-5 py-8 sm:p-10">
+        <div className="space-y-8 rounded-sm bg-vellum px-5 py-8 sm:p-10">
           <AmountPicker />
           <BankDetails />
           <div>

@@ -36,7 +36,7 @@ export const LocaleSwitcher = (props: { tone?: 'light' | 'v2' }) => {
       onChange={handleChange}
       className={
         isV2
-          ? 'min-h-11 cursor-pointer rounded-sm border border-charcoal/40 bg-gold-light px-2 text-base text-charcoal transition-colors duration-300 hover:border-charcoal/60'
+          ? 'min-h-11 cursor-pointer rounded-sm border border-charcoal/40 bg-paper-aged px-2 text-base text-charcoal transition-colors duration-300 hover:border-charcoal/60'
           : 'border border-gray-300 font-medium focus:outline-hidden focus-visible:ring-3'
       }
       aria-label={t('change_language')}

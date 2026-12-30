@@ -271,7 +271,20 @@ theme: {
 
 ---
 
-## 12. Future Extensions
+## 12. Manuscript Theme (main site pages)
+
+The main site pages (`data-design="v2"`) look like one long handwritten folio. Colors are the `@theme` tokens in `src/styles/global.css`: iron-gall inks (`charcoal`, `ink`), madder red (`rust`), `lapis`, `gold`, and three papers (`vellum`, `paper`, `paper-aged`).
+
+* `aged-paper`: stained paper with browned edges, for full-width surfaces only. The edge gradient is the one gradient allowed
+* `ruled-margins`: red and lapis margin lines beside the text
+* `illuminated-band`: gold and lapis border, only below a page opening and above the footer
+* `plate`: thin ink line around a picture
+
+Cards, forms and dialogs stay flat on plain `vellum`.
+
+---
+
+## 13. Future Extensions
 
 * Timeline component system
 * Biography layout template

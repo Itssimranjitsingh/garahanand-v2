@@ -22,7 +22,7 @@ export default async function TeamPage(props: TeamPageProps) {
   const t = await getTranslations('TeamPage');
 
   return (
-    <div className="bg-slate">
+    <div className="bg-paper">
       <HomeNavbar />
       <main>
         <PageIntro

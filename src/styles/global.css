@@ -13,15 +13,20 @@
     var(--font-noto-gurmukhi), Georgia, serif;
 }
 
-/** GarhAnand v2 palette. On light surfaces accent text is `rust`; on `slate` it is `gold-light`, as `gold` is only legible on `ink`. */
+/**
+ * GarhAnand v2 palette, taken from the pigments of old Gurmukhi manuscripts: iron-gall inks, madder red (`rust`), lapis and gold.
+ * On paper surfaces accent text is `rust`; on `ink` and `lapis` it is `gold-light`.
+ */
 @theme {
-  --color-paper: #f3f3f2;
-  --color-charcoal: #313130;
-  --color-ink: #252b2c;
-  --color-slate: #495759;
-  --color-gold: #d8af6b;
-  --color-gold-light: #ebd5b0;
-  --color-rust: #a44624;
+  --color-vellum: #f8efda;
+  --color-paper: #f3e6c8;
+  --color-paper-aged: #ebd3a8;
+  --color-charcoal: #2e2118;
+  --color-ink: #231811;
+  --color-lapis: #33466a;
+  --color-gold: #cfa755;
+  --color-gold-light: #ecd9ae;
+  --color-rust: #7b2316;
   --leading-display: 1.12;
   --tracking-display: -0.015em;
 }
@@ -35,6 +40,20 @@
   /** Punjabi pages use the handwritten Riyasti font (`--font-puratan` is the alternative); the other languages keep Noto for Gurmukhi. */
   html[lang='pa']:has([data-design='v2']) {
     --font-hastlikhat: var(--font-riyasti);
+  }
+
+  [data-design='v2'] :where(h1, h2, h3) {
+    font-weight: 500;
+  }
+
+  /** Older pages (`data-design="v1"`) keep their gray utilities, tinted here with manuscript inks. */
+  [data-design='v1'] {
+    --color-gray-300: rgb(46 33 24 / 0.25);
+    --color-gray-400: rgb(46 33 24 / 0.4);
+    --color-gray-600: rgb(46 33 24 / 0.8);
+    --color-gray-700: rgb(46 33 24 / 0.9);
+    --color-gray-800: var(--color-charcoal);
+    --color-gray-900: var(--color-charcoal);
   }
 
   html:has(dialog[open]) {
@@ -62,11 +81,15 @@
     font-family: var(--font-body);
     line-height: 1.7;
     background-color: rgb(245 230 211);
-    background-image: url('/assets/paper_texture/01_paper_texture.jpg');
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
     background-attachment: fixed;
+  }
+
+  /** Only the older pages load this large photo; v2 sections bring their own `aged-paper`. */
+  html:has([data-design='v1']) body {
+    background-image: url('/assets/paper_texture/01_paper_texture.jpg');
   }
 
   html[data-paper-texture='01_paper_texture.jpg'] body {
@@ -153,8 +176,16 @@
     position: fixed;
     inset: 0;
     z-index: 0;
-    background: rgba(255, 248, 235, 0.65);
+    background: rgba(255, 248, 235, 0.35);
     pointer-events: none;
+  }
+
+  html:has([data-design='v2']) body {
+    background: var(--color-paper);
+  }
+
+  html:has([data-design='v2']) body::before {
+    content: none;
   }
 
   body > * {
@@ -164,6 +195,57 @@
 }
 
 @layer components {
+  /** Stained, fibrous paper with browned outer edges, multiplied over the element's background color. */
+  .aged-paper {
+    background-image:
+      linear-gradient(
+        to right,
+        rgb(150 100 45 / 0.35),
+        transparent min(5rem, 8%) calc(100% - min(5rem, 8%)),
+        rgb(150 100 45 / 0.35)
+      ),
+      url('/assets/others/aged-paper.webp');
+    background-size: auto, 1024px;
+    background-blend-mode: multiply;
+  }
+
+  /** Red and lapis margin lines ruled down both sides of the text, as on a handwritten folio. */
+  .ruled-margins {
+    --margin-inset: max(4px, calc(50% - 600px));
+    position: relative;
+  }
+
+  .ruled-margins::before,
+  .ruled-margins::after {
+    content: '';
+    position: absolute;
+    inset-block: 0;
+    pointer-events: none;
+  }
+
+  .ruled-margins::before {
+    inset-inline: var(--margin-inset);
+    border-inline: 1px solid rgb(51 70 106 / 0.7);
+  }
+
+  .ruled-margins::after {
+    inset-inline: calc(var(--margin-inset) + 3px);
+    border-inline: 5px double rgb(123 35 22 / 0.75);
+  }
+
+  /** Gold scallops on lapis, after the border of an illuminated Japji Sahib. */
+  .illuminated-band {
+    height: 36px;
+    background: url('/assets/others/illuminated-border.svg') center / 48px 36px
+      repeat-x;
+  }
+
+  /** Thin ink line around a picture, like a painting set into a page. */
+  .plate {
+    outline: 1px solid rgb(46 33 24 / 0.45);
+    outline-offset: 4px;
+  }
+
   /** Gurmukhi quote on non-`pa` locales (Noto Serif Gurmukhi is already global on `lang="pa"`). */
   .gurmukhi-quote {
     font-family: var(--font-gurmukhi);

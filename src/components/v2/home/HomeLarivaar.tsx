@@ -95,9 +95,8 @@ export function HomeLarivaar() {
   const endMark = isLarivaar ? '॥' : '\u00A0।';
 
   return (
-    <HomeSection id="learn" tone="dark">
+    <HomeSection id="learn" tone="aged">
       <SectionHeading
-        tone="dark"
         eyebrow={t('eyebrow')}
         title={t('title')}
         description={t('select_description')}
@@ -105,7 +104,7 @@ export function HomeLarivaar() {
 
       <div className="rounded-sm bg-ink px-5 py-8 sm:px-10 md:py-12">
         <div className="flex flex-wrap items-center justify-between gap-4">
-          <div className="inline-flex gap-1 rounded-sm bg-slate p-1">
+          <div className="inline-flex gap-1 rounded-sm bg-lapis p-1">
             <ModeButton
               isActive={isLarivaar}
               onClick={() => {
@@ -169,7 +168,9 @@ export function HomeLarivaar() {
         {infoCards.map((card) => (
           <div key={card.title}>
             <dt className="font-display text-2xl">{card.title}</dt>
-            <dd className="mt-2 text-lg text-paper/75">{card.description}</dd>
+            <dd className="mt-2 text-lg text-charcoal/80">
+              {card.description}
+            </dd>
           </div>
         ))}
       </dl>

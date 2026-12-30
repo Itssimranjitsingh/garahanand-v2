@@ -49,6 +49,7 @@ export function HomeHero() {
           </a>
         </div>
       </div>
+      <div aria-hidden className="illuminated-band relative" />
     </section>
   );
 }

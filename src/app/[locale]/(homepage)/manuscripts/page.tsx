@@ -30,7 +30,7 @@ export default async function ManuscriptsPage(props: ManuscriptsPageProps) {
   const t = await getTranslations('ManuscriptsPage');
 
   return (
-    <div className="bg-slate">
+    <div className="bg-paper">
       <HomeNavbar />
       <main>
         <PageIntro heading={t('heading')} intro={t('intro')} />

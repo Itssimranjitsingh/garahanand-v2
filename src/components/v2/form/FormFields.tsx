@@ -114,7 +114,7 @@ export function CheckboxGroup(props: {
               type="checkbox"
               name={props.name}
               value={option}
-              className="size-5 shrink-0 cursor-pointer accent-slate"
+              className="size-5 shrink-0 cursor-pointer accent-lapis"
             />
             {option}
           </label>

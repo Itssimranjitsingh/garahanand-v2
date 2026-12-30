@@ -13,7 +13,7 @@ export const BaseTemplate = (props: {
   const t = useTranslations('BaseTemplate');
 
   return (
-    <div className="w-full px-1 text-gray-700 antialiased">
+    <div data-design="v1" className="w-full px-1 text-gray-700 antialiased">
       <div className="mx-auto max-w-3xl">
         <header className="border-b border-gray-300">
           <div className="flex flex-col gap-6 pt-16 pb-8 sm:flex-row sm:items-center sm:gap-8">

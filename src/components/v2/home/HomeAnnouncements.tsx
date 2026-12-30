@@ -53,7 +53,7 @@ export function HomeAnnouncements(props: { announcements: Announcement[] }) {
 
   return (
     <HomeSection id="announcements" tone="light">
-      <SectionHeading tone="light" eyebrow={t('eyebrow')} title={t('title')} />
+      <SectionHeading eyebrow={t('eyebrow')} title={t('title')} />
       <ul>
         {props.announcements.map((announcement) => (
           <li key={announcement._id}>

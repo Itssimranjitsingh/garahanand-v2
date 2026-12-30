@@ -41,15 +41,15 @@ function ActivityCard(props: { activity: Activity; onOpen: () => void }) {
         width={640}
         height={480}
         sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 280px"
-        className="aspect-4/3 w-full rounded-sm object-cover transition-opacity duration-300 group-hover:opacity-85"
+        className="plate aspect-4/3 w-full rounded-sm object-cover transition-opacity duration-300 group-hover:opacity-85"
       />
       <span className="mt-5 font-display text-2xl leading-snug font-medium">
         {props.activity.title}
       </span>
-      <span className="mt-2 mb-4 text-lg leading-relaxed text-paper/75">
+      <span className="mt-2 mb-4 text-lg leading-relaxed text-charcoal/80">
         {props.activity.description}
       </span>
-      <span className="mt-auto text-lg text-gold-light underline decoration-gold-light/40 underline-offset-4 transition-colors duration-300 group-hover:decoration-gold-light">
+      <span className="mt-auto text-lg text-rust underline decoration-rust/40 underline-offset-4 transition-colors duration-300 group-hover:decoration-rust">
         {t('view_photos', {
           count: GALLERY_IMAGES[props.activity.category].length,
         })}
@@ -97,9 +97,8 @@ export function HomeActivities() {
   );
 
   return (
-    <HomeSection id="activities" tone="dark">
+    <HomeSection id="activities" tone="aged">
       <SectionHeading
-        tone="dark"
         eyebrow={t('eyebrow')}
         title={t('title')}
         description={t('description')}
@@ -140,7 +139,7 @@ export function HomeActivities() {
                 width={640}
                 height={480}
                 sizes="(max-width: 768px) 50vw, 320px"
-                className="aspect-4/3 w-full rounded-sm bg-paper object-cover"
+                className="plate aspect-4/3 w-full rounded-sm bg-paper object-cover"
               />
             ))}
           </div>

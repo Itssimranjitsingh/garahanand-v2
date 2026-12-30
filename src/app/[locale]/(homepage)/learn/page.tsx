@@ -35,7 +35,7 @@ export default async function LearnPage(props: LearnPageProps) {
   const t = await getTranslations('LearnPage');
 
   return (
-    <div className="bg-slate">
+    <div className="bg-paper">
       <HomeNavbar />
       <main>
         <PageIntro
@@ -44,14 +44,13 @@ export default async function LearnPage(props: LearnPageProps) {
           intro={t('intro')}
         />
         <HomeSection tone="light">
-          <SectionHeading tone="light" title={t('topics_title')} />
-          <LearnTopics tone="light" />
+          <SectionHeading title={t('topics_title')} />
+          <LearnTopics />
         </HomeSection>
         <LearnWays />
         <HomeSection tone="light">
           <div className="mx-auto max-w-3xl">
             <SectionHeading
-              tone="light"
               title={t('form_title')}
               description={t('form_description')}
               isStacked

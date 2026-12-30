@@ -41,7 +41,7 @@ export default async function HomePage(props: Props) {
   );
 
   return (
-    <div className="bg-slate">
+    <div className="bg-paper">
       <HomeNavbar />
       <main>
         <HomeHero />

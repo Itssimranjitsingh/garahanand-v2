@@ -30,11 +30,11 @@ export function Dialog(props: {
           event.currentTarget.close();
         }
       }}
-      className="m-auto max-h-[calc(100dvh-2rem)] w-[calc(100%-2rem)] max-w-5xl overflow-y-auto overscroll-contain rounded-sm bg-white text-charcoal backdrop:bg-ink/85"
+      className="m-auto max-h-[calc(100dvh-2rem)] w-[calc(100%-2rem)] max-w-5xl overflow-y-auto overscroll-contain rounded-sm bg-vellum text-charcoal backdrop:bg-ink/85"
     >
       <form
         method="dialog"
-        className="sticky top-0 z-10 flex justify-end bg-white px-5 py-3 sm:px-8"
+        className="sticky top-0 z-10 flex justify-end bg-vellum px-5 py-3 sm:px-8"
       >
         <button
           type="submit"

@@ -88,15 +88,15 @@ export default async function BlogPostPage(props: BlogPostPageProps) {
     t('hero_image_alt', { title: post.title });
 
   return (
-    <div className="bg-slate">
+    <div className="bg-paper">
       <HomeNavbar />
       <main>
         <article>
-          <header className="px-5 py-14 text-paper sm:px-8 md:py-20">
+          <header className="aged-paper ruled-margins bg-paper-aged px-5 py-14 text-charcoal sm:px-8 md:py-20">
             <div className="mx-auto max-w-3xl">
               <Link
                 href="/blog/"
-                className="inline-block py-2 text-lg text-gold-light transition-colors duration-300 hover:text-paper"
+                className="inline-block py-2 text-lg text-rust transition-colors duration-300 hover:text-charcoal"
               >
                 {t('back_to_blog')}
               </Link>
@@ -104,15 +104,16 @@ export default async function BlogPostPage(props: BlogPostPageProps) {
                 {post.title}
               </h1>
               {post.excerpt ? (
-                <p className="mt-6 text-xl text-paper/80">{post.excerpt}</p>
+                <p className="mt-6 text-xl text-charcoal/80">{post.excerpt}</p>
               ) : null}
-              <p className="mt-6 text-lg text-gold-light">
+              <p className="mt-6 text-lg text-rust">
                 {dateFormatter.format(new Date(post.publishedAt))}
               </p>
             </div>
           </header>
+          <div aria-hidden className="illuminated-band" />
 
-          <div className="bg-paper px-5 py-14 text-charcoal sm:px-8 md:py-20">
+          <div className="aged-paper ruled-margins bg-paper px-5 py-14 text-charcoal sm:px-8 md:py-20">
             {hero ? (
               <Image
                 alt={imageAlt}
@@ -121,7 +122,7 @@ export default async function BlogPostPage(props: BlogPostPageProps) {
                 src={hero}
                 width={1200}
                 sizes="(max-width: 1024px) 100vw, 60rem"
-                className="mx-auto mb-12 h-auto w-full max-w-5xl rounded-sm md:mb-16"
+                className="plate mx-auto mb-12 h-auto w-full max-w-5xl rounded-sm md:mb-16"
               />
             ) : null}
             <div className="mx-auto max-w-3xl">

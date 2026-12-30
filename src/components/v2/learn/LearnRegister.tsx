@@ -16,10 +16,9 @@ export function LearnRegister() {
   ];
 
   return (
-    <HomeSection id="register" tone="dark">
+    <HomeSection id="register" tone="aged">
       <div className="mx-auto max-w-3xl">
         <SectionHeading
-          tone="dark"
           title={t('register_title')}
           description={t('register_description')}
           isStacked
@@ -27,7 +26,7 @@ export function LearnRegister() {
         <h3 className="font-display text-2xl leading-snug font-medium">
           {t('register_requirements_title')}
         </h3>
-        <ul className="mt-3 list-disc space-y-2 pl-5 text-lg text-paper/75 marker:text-gold-light">
+        <ul className="mt-3 list-disc space-y-2 pl-5 text-lg text-charcoal/80 marker:text-rust">
           {requirements.map((item) => (
             <li key={item}>{item}</li>
           ))}
@@ -37,13 +36,13 @@ export function LearnRegister() {
             href={STUDENT_FORM_URL}
             target="_blank"
             rel="noreferrer noopener"
-            className={buttonStyles.primaryDark}
+            className={buttonStyles.primary}
           >
             {t('register_link')}
           </a>
           <Link
             href="/rules"
-            className="text-lg text-gold-light underline decoration-gold-light/40 underline-offset-4 transition-colors duration-300 hover:decoration-gold-light"
+            className="text-lg text-rust underline decoration-rust/40 underline-offset-4 transition-colors duration-300 hover:decoration-rust"
           >
             {t('rules_link')}
           </Link>

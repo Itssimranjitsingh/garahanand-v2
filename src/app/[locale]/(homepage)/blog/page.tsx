@@ -39,11 +39,11 @@ function BlogPostRow(props: {
           width={960}
           height={640}
           sizes="(max-width: 768px) 100vw, 470px"
-          className="aspect-3/2 w-full rounded-sm object-cover md:col-span-5"
+          className="plate aspect-3/2 w-full rounded-sm object-cover md:col-span-5"
         />
       ) : null}
       <div className="md:col-span-7">
-        <p className="text-lg text-slate">{props.date}</p>
+        <p className="text-lg text-lapis">{props.date}</p>
         <h2 className="mt-1 font-display text-3xl leading-display md:text-4xl">
           <Link
             href={`/blog/${props.post.slug}/`}
@@ -97,7 +97,7 @@ export default async function BlogPage(props: BlogPageProps) {
   });
 
   return (
-    <div className="bg-slate">
+    <div className="bg-paper">
       <HomeNavbar />
       <main>
         <PageIntro heading={t('heading')} intro={t('intro')} />

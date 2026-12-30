@@ -9,15 +9,14 @@ export function HomeLearn() {
   const t = useTranslations('HomeLearn');
 
   return (
-    <HomeSection tone="dark">
+    <HomeSection tone="aged">
       <SectionHeading
-        tone="dark"
         eyebrow={t('eyebrow')}
         title={t('title')}
         description={t('description')}
       />
-      <LearnTopics tone="dark" />
-      <Link href="/learn" className={`mt-12 ${buttonStyles.primaryDark}`}>
+      <LearnTopics />
+      <Link href="/learn" className={`mt-12 ${buttonStyles.primary}`}>
         {t('learn_link')}
       </Link>
     </HomeSection>

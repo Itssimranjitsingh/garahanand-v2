@@ -37,7 +37,6 @@ export function HomeManuscripts() {
   return (
     <HomeSection id="manuscripts" tone="light">
       <SectionHeading
-        tone="light"
         title={t('title')}
         description={t('description')}
         isStacked
@@ -77,7 +76,7 @@ export function HomeManuscripts() {
             alt=""
             width={MANUSCRIPTS.fresco.width}
             height={MANUSCRIPTS.fresco.height}
-            className="aspect-square w-full rounded-sm object-cover object-bottom"
+            className="plate aspect-square w-full rounded-sm object-cover object-bottom"
           />
           <ManuscriptCaption id="fresco" />
         </figure>

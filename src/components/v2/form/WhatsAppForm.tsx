@@ -102,7 +102,7 @@ export function WhatsAppForm(props: {
         setWhatsAppUrl(url);
         window.open(url, '_blank', 'noopener,noreferrer');
       }}
-      className="space-y-8 rounded-sm bg-white px-5 py-8 sm:p-10"
+      className="space-y-8 rounded-sm bg-vellum px-5 py-8 sm:p-10"
     >
       <p className="text-base text-charcoal/75">{t('required_note')}</p>
       <ContactFields />
