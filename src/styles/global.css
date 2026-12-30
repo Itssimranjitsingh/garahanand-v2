@@ -5,9 +5,12 @@
 @theme inline {
   --font-heading: var(--font-playfair), ui-serif, Georgia, serif;
   --font-body: var(--font-eb-garamond), ui-serif, Georgia, serif;
-  --font-gurmukhi: var(--font-noto-gurmukhi), 'Noto Serif Gurmukhi', serif;
+  --font-gurmukhi:
+    var(--font-hastlikhat, var(--font-noto-gurmukhi)),
+    var(--font-noto-gurmukhi), 'Noto Serif Gurmukhi', serif;
   --font-display:
-    var(--font-cormorant), var(--font-noto-gurmukhi), Georgia, serif;
+    var(--font-cormorant), var(--font-hastlikhat, var(--font-noto-gurmukhi)),
+    var(--font-noto-gurmukhi), Georgia, serif;
 }
 
 /** GarhAnand v2 palette. On light surfaces accent text is `rust`; on `slate` it is `gold-light`, as `gold` is only legible on `ink`. */
@@ -24,9 +27,14 @@
 }
 
 @layer base {
-  /** GarhAnand v2 pages only (`data-design="v2"`). Keeps anchored sections clear of the sticky navbar. */
+  /** Main site pages only (`data-design="v2"`). Keeps anchored sections clear of the sticky navbar. */
   html:has([data-design='v2']) {
     scroll-padding-top: 4.5rem;
+  }
+
+  /** Punjabi pages use the handwritten Riyasti font (`--font-puratan` is the alternative); the other languages keep Noto for Gurmukhi. */
+  html[lang='pa']:has([data-design='v2']) {
+    --font-hastlikhat: var(--font-riyasti);
   }
 
   html:has(dialog[open]) {
