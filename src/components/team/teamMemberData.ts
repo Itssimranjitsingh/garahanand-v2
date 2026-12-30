@@ -1,10 +1,11 @@
 export type TeamMember = {
   name: string;
-  role: string;
-  summary: string;
-  bio: string[];
+  role?: string;
+  zone?: string;
+  phone?: string;
+  summary?: string;
+  bio?: string[];
   image?: string;
-  imageFit?: 'cover' | 'contain';
   imagePosition?: string;
 };
 
@@ -12,6 +13,8 @@ export const TEAM_MEMBERS = [
   {
     name: 'Jathedar Simranjeet Singh',
     role: 'Guiding light',
+    zone: 'USA zone',
+    phone: '+1 909 760 9765',
     summary: 'Guiding GarhAnand through Gurbani writing, tradition, and seva.',
     bio: [
       'Jathedar Simranjeet Singh guides GarhAnand with a deep commitment to Gurbani writing, Larivaar learning, and the preservation of Sikh manuscript traditions.',
@@ -22,39 +25,30 @@ export const TEAM_MEMBERS = [
   },
   {
     name: 'Kamaldeep Singh',
-    role: 'Technical sevadar',
+    role: 'Akharkari teacher and technical sevadar',
+    zone: 'Bhopal and Delhi zone',
+    phone: '+91 70005 09387',
     summary:
-      'Data analyst supporting GarhAnand through technical seva since 2021.',
+      'Data analyst teaching Akharkari and supporting GarhAnand’s technical seva since 2021.',
     bio: [
-      'Kamaldeep Singh works in the corporate sector as a data analyst.',
-      'He has been a dedicated member of GarhAnand since 2021, offering volunteer support for the organization’s technical needs and helping strengthen the seva behind its mission.',
+      'Kamaldeep Singh is from Itarsi, Madhya Pradesh, and works as a data analyst at Bank of America.',
+      'He has been a dedicated member of GarhAnand since 2021 and has 4–5 years of experience teaching Akharkari.',
+      'He also volunteers for the organization’s technical needs, helping strengthen the seva behind its mission.',
     ],
-    image: '/assets/main/kamaldeep.jpeg',
-    imageFit: 'contain',
+    image: '/assets/others/kamaldeep-singh.jpg',
     imagePosition: 'top',
   },
   {
-    name: 'Azad Kamboj',
-    role: 'Camp coordination',
-    summary:
-      'Legal professional supporting camps, coordination, and technical seva.',
-    bio: [
-      'Azad Kamboj is from Chandigarh and holds degrees in commerce and law. He currently serves in the government sector as a legal assistant.',
-      'Associated with GarhAnand since 2019, he has helped organize the last five camps and continues to volunteer across coordination, operations, and technical support for the organization.',
-    ],
-  },
-  {
-    name: 'Ishmeet Kaur',
-    role: 'Sevadar',
-    summary: 'Serving GarhAnand and its mission with steady dedication.',
-    bio: [
-      'Ishmeet Kaur serves with GarhAnand as part of the sangat supporting the organization’s ongoing mission.',
-      'More details about her seva and journey will be added soon.',
-    ],
+    name: 'Jashanpreet Singh',
+    zone: 'Punjab zone',
+    phone: '+91 94646 01570',
+    image: '/assets/others/jashanpreet-singh.jpg',
+    imagePosition: 'top',
   },
   {
     name: 'Inderjeet Singh',
     role: 'Volunteer sevadar',
+    zone: 'Europe zone',
     summary:
       'Medical doctor in Germany and dedicated GarhAnand volunteer since 2021.',
     bio: [
@@ -63,8 +57,17 @@ export const TEAM_MEMBERS = [
     ],
   },
   {
+    name: 'Prabhpreet Singh',
+    zone: 'Canada zone',
+  },
+  {
+    name: 'Jasraj Singh',
+    zone: 'Canada zone',
+  },
+  {
     name: 'Nitjap Kaur',
     role: 'Founding member',
+    zone: 'Chandigarh zone',
     summary:
       'Founding member supporting camps, universities, and the Akharkari mission.',
     bio: [
@@ -73,6 +76,14 @@ export const TEAM_MEMBERS = [
       'She believes Akharkari, the writing of Gurbani, is a divine art that happens only through Maharaj’s kirpa and grace. For her, Maharaj guides the sevadar by holding their hand and making them write.',
       'Her role has remained seva-driven, from volunteering at camps in gurdwaras and universities to contributing to the organization’s wider vision and mission.',
     ],
+  },
+  {
+    name: 'Amrit Kaur',
+    zone: 'Online',
+  },
+  {
+    name: 'Tegh Singh',
+    zone: 'Online',
   },
   {
     name: 'Divya Kalwani',

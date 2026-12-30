@@ -14,6 +14,9 @@
     "footer_text": "© {year} {name}. All rights reserved.",
     "main_navigation_label": "Main navigation"
   },
+  "TeamPage": {
+    "contact_invitation": "Would you like to learn about Larivaar? Reach out to our team on the numbers below."
+  },
   "HomePage": {
     "meta_title": "GarhAnand — Sacred Larivaar Learning",
     "meta_description": "GarhAnand teaches the ancient art of Larivaar — continuous Gurmukhi script — as a path toward deeper understanding of Gurbani."

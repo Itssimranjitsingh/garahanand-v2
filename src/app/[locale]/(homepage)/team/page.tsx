@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { setRequestLocale } from 'next-intl/server';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { HomeFooter } from '@/components/v2/home/HomeFooter';
 import { HomeNavbar } from '@/components/v2/home/HomeNavbar';
 import { HomeSection } from '@/components/v2/home/HomeSection';
@@ -19,6 +19,7 @@ export const metadata: Metadata = {
 export default async function TeamPage(props: TeamPageProps) {
   const { locale } = await props.params;
   setRequestLocale(locale);
+  const t = await getTranslations('TeamPage');
 
   return (
     <div className="bg-slate">
@@ -30,6 +31,9 @@ export default async function TeamPage(props: TeamPageProps) {
           intro="GarhAnand is carried by sevadar, teachers, and students working together to preserve Larivaar learning and strengthen the traditions of the Panth."
         />
         <HomeSection tone="light">
+          <p className="mb-12 max-w-3xl font-display text-2xl leading-relaxed text-balance md:mb-16 md:text-3xl md:leading-relaxed">
+            {t('contact_invitation')}
+          </p>
           <TeamMembers />
         </HomeSection>
       </main>

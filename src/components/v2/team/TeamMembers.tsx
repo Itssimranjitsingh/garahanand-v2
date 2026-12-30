@@ -39,6 +39,57 @@ function MemberPortrait(props: { member: TeamMember }) {
   );
 }
 
+function MemberSubtitle(props: { member: TeamMember }) {
+  return [props.member.role, props.member.zone].filter(Boolean).join(' · ');
+}
+
+function MemberPhone(props: { phone: string }) {
+  return (
+    <a
+      href={`tel:${props.phone.replaceAll(' ', '')}`}
+      className="relative inline-block text-lg text-rust underline decoration-rust/40 underline-offset-4 transition-colors duration-300 hover:decoration-rust"
+    >
+      {props.phone}
+    </a>
+  );
+}
+
+function MemberCard(props: { member: TeamMember; onOpen: () => void }) {
+  return (
+    <article className="group relative grid grid-cols-[6.5rem_1fr] items-center gap-5 sm:grid-cols-[9rem_1fr] sm:gap-7">
+      <MemberPortrait member={props.member} />
+      <div>
+        <h2 className="font-display text-2xl leading-display font-medium md:text-3xl">
+          {props.member.bio ? (
+            <button
+              type="button"
+              onClick={props.onOpen}
+              className="cursor-pointer text-left decoration-rust/60 decoration-1 underline-offset-4 group-hover:underline after:absolute after:inset-0"
+            >
+              {props.member.name}
+            </button>
+          ) : (
+            props.member.name
+          )}
+        </h2>
+        <p className="mt-1 text-lg text-slate">
+          <MemberSubtitle member={props.member} />
+        </p>
+        {props.member.summary ? (
+          <p className="mt-2 text-lg leading-relaxed text-charcoal/80">
+            {props.member.summary}
+          </p>
+        ) : null}
+        {props.member.phone ? (
+          <p className="mt-2">
+            <MemberPhone phone={props.member.phone} />
+          </p>
+        ) : null}
+      </div>
+    </article>
+  );
+}
+
 export function TeamMembers() {
   const [selectedMember, setSelectedMember] = useState<TeamMember | null>(null);
 
@@ -47,26 +98,12 @@ export function TeamMembers() {
       <ul className="grid gap-x-12 gap-y-10 md:grid-cols-2 md:gap-y-14">
         {TEAM_MEMBERS.map((member) => (
           <li key={member.name}>
-            <button
-              type="button"
-              onClick={() => {
+            <MemberCard
+              member={member}
+              onOpen={() => {
                 setSelectedMember(member);
               }}
-              className="group grid w-full cursor-pointer grid-cols-[6.5rem_1fr] items-center gap-5 text-left sm:grid-cols-[9rem_1fr] sm:gap-7"
-            >
-              <MemberPortrait member={member} />
-              <span>
-                <span className="block font-display text-2xl leading-display font-medium decoration-rust/60 decoration-1 underline-offset-4 group-hover:underline md:text-3xl">
-                  {member.name}
-                </span>
-                <span className="mt-1 block text-lg text-slate">
-                  {member.role}
-                </span>
-                <span className="mt-2 block text-lg leading-relaxed text-charcoal/80">
-                  {member.summary}
-                </span>
-              </span>
-            </button>
+            />
           </li>
         ))}
       </ul>
@@ -90,9 +127,16 @@ export function TeamMembers() {
               >
                 {selectedMember.name}
               </h2>
-              <p className="mt-2 text-lg text-slate">{selectedMember.role}</p>
+              <p className="mt-2 text-lg text-slate">
+                <MemberSubtitle member={selectedMember} />
+              </p>
+              {selectedMember.phone ? (
+                <p className="mt-2">
+                  <MemberPhone phone={selectedMember.phone} />
+                </p>
+              ) : null}
               <div className="mt-6 max-w-xl space-y-5 text-lg text-charcoal/90">
-                {selectedMember.bio.map((paragraph) => (
+                {selectedMember.bio?.map((paragraph) => (
                   <p key={paragraph}>{paragraph}</p>
                 ))}
               </div>
