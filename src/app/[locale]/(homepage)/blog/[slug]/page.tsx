@@ -2,9 +2,9 @@ import type { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import Image from 'next/image';
 import { notFound } from 'next/navigation';
-import { PortableBlogBody } from '@/components/blog/PortableBlogBody';
-import { HomeFooter } from '@/components/home/HomeFooter';
-import { HomeNavbar } from '@/components/home/HomeNavbar';
+import { PortableBlogBody } from '@/components/v2/blog/PortableBlogBody';
+import { HomeFooter } from '@/components/v2/home/HomeFooter';
+import { HomeNavbar } from '@/components/v2/home/HomeNavbar';
 import { Link } from '@/libs/I18nNavigation';
 import { routing } from '@/libs/I18nRouting';
 import { client } from '@/sanity/client';
@@ -15,8 +15,6 @@ import type { BlogPostDetail } from '@/sanity/types';
 type BlogPostPageProps = {
   params: Promise<{ locale: string; slug: string }>;
 };
-
-const FONT_DISPLAY = 'var(--font-cormorant), Georgia, serif';
 
 export const revalidate = 3600;
 export const dynamicParams = true;
@@ -102,138 +100,46 @@ export default async function BlogPostPage(props: BlogPostPageProps) {
     t('hero_image_alt', { title: post.title });
 
   return (
-    <div style={{ background: '#0F2A2A' }}>
+    <div className="bg-slate">
       <HomeNavbar />
-      <main style={{ paddingTop: 64 }}>
+      <main>
         <article>
-          <header
-            style={{
-              background: '#0F2A2A',
-              borderBottom: '1px solid rgba(194,163,107,0.10)',
-              padding: '56px 0 72px',
-            }}
-          >
-            <div
-              style={{
-                maxWidth: 960,
-                margin: '0 auto',
-                padding: '0 32px',
-              }}
-            >
+          <header className="px-5 py-14 text-paper sm:px-8 md:py-20">
+            <div className="mx-auto max-w-3xl">
               <Link
                 href="/blog/"
-                style={{
-                  color: '#C2A36B',
-                  display: 'inline-block',
-                  fontSize: 12,
-                  fontWeight: 500,
-                  letterSpacing: '0.06em',
-                  marginBottom: 34,
-                  textDecoration: 'none',
-                  textTransform: 'uppercase',
-                }}
+                className="inline-block py-2 text-lg text-gold-light transition-colors duration-300 hover:text-paper"
               >
                 {t('back_to_blog')}
               </Link>
-              <p
-                style={{
-                  color: '#7FAF9B',
-                  fontSize: 11,
-                  fontWeight: 500,
-                  letterSpacing: '0.12em',
-                  margin: '0 0 14px',
-                  textTransform: 'uppercase',
-                }}
-              >
-                {dateFormatter.format(new Date(post.publishedAt))}
-              </p>
-              <h1
-                style={{
-                  color: '#F5F1E8',
-                  fontFamily: FONT_DISPLAY,
-                  fontSize: 'clamp(38px,6vw,72px)',
-                  fontWeight: 300,
-                  letterSpacing: '-0.03em',
-                  lineHeight: 1.08,
-                  margin: 0,
-                  maxWidth: 840,
-                }}
-              >
+              <h1 className="mt-6 font-display text-[clamp(2.5rem,5.5vw,4rem)] leading-display tracking-display text-balance">
                 {post.title}
               </h1>
               {post.excerpt ? (
-                <p
-                  style={{
-                    color: 'rgba(245,241,232,0.62)',
-                    fontSize: 17,
-                    lineHeight: 1.8,
-                    margin: '22px 0 0',
-                    maxWidth: 680,
-                  }}
-                >
-                  {post.excerpt}
-                </p>
+                <p className="mt-6 text-xl text-paper/80">{post.excerpt}</p>
               ) : null}
+              <p className="mt-6 text-lg text-gold-light">
+                {dateFormatter.format(new Date(post.publishedAt))}
+              </p>
             </div>
           </header>
 
-          <section
-            style={{
-              background: '#EAE3D5',
-              borderTop: '1px solid rgba(26,46,46,0.08)',
-              padding: hero ? '0 0 96px' : '72px 0 96px',
-            }}
-          >
-            <div
-              style={{
-                maxWidth: 960,
-                margin: '0 auto',
-                padding: '0 32px',
-              }}
-            >
-              {hero ? (
-                <figure
-                  style={{
-                    border: '1px solid rgba(194,163,107,0.18)',
-                    borderRadius: 4,
-                    margin: 0,
-                    overflow: 'hidden',
-                    position: 'relative',
-                    top: -44,
-                  }}
-                >
-                  <Image
-                    alt={imageAlt}
-                    height={630}
-                    preload
-                    src={hero}
-                    width={1200}
-                    sizes="(max-width: 768px) 100vw, 60rem"
-                    style={{
-                      display: 'block',
-                      filter: 'saturate(0.86)',
-                      height: 'auto',
-                      maxHeight: '34rem',
-                      objectFit: 'cover',
-                      width: '100%',
-                    }}
-                  />
-                </figure>
-              ) : null}
-
-              <div
-                style={{
-                  background: 'rgba(255,255,255,0.42)',
-                  border: '1px solid rgba(194,163,107,0.16)',
-                  borderRadius: 4,
-                  marginTop: hero ? -12 : 0,
-                  padding: 'clamp(28px,5vw,56px)',
-                }}
-              >
-                <PortableBlogBody value={post.body} />
-              </div>
+          <div className="bg-paper px-5 py-14 text-charcoal sm:px-8 md:py-20">
+            {hero ? (
+              <Image
+                alt={imageAlt}
+                height={630}
+                preload
+                src={hero}
+                width={1200}
+                sizes="(max-width: 1024px) 100vw, 60rem"
+                className="mx-auto mb-12 h-auto w-full max-w-5xl rounded-sm md:mb-16"
+              />
+            ) : null}
+            <div className="mx-auto max-w-3xl">
+              <PortableBlogBody value={post.body} />
             </div>
-          </section>
+          </div>
         </article>
       </main>
       <HomeFooter />

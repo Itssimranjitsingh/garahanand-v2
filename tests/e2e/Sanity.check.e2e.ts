@@ -14,7 +14,7 @@ test.describe('Sanity', () => {
 
       await expect(
         page.getByRole('heading', {
-          name: 'Return to the Unbroken Word of the Guru',
+          name: 'Gurbani writing tradition',
         })
       ).toBeVisible();
     });

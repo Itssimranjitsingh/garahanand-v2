@@ -10,6 +10,24 @@ const baseConfig: NextConfig = {
     position: 'bottom-right',
   },
   poweredByHeader: false,
+  // The current design was first published under `/v2`; keep those links working
+  redirects: () => [
+    {
+      source: '/v2',
+      destination: '/',
+      permanent: true,
+    },
+    {
+      source: '/v2/:path*',
+      destination: '/:path*',
+      permanent: true,
+    },
+    {
+      source: '/:locale(en|hi|pa)/v2/:path*',
+      destination: '/:locale/:path*',
+      permanent: true,
+    },
+  ],
   reactStrictMode: true,
   reactCompiler: process.env.NODE_ENV === 'production', // Keep the development environment fast
   images: {

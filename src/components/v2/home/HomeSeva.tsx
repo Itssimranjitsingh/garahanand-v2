@@ -222,7 +222,7 @@ export function HomeSeva() {
             {t('volunteer_description')}
           </p>
           <Link
-            href="/v2/volunteer"
+            href="/volunteer"
             className={`mt-5 ${buttonStyles.outlineLight}`}
           >
             {t('volunteer_link')}

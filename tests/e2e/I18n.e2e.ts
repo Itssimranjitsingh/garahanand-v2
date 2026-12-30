@@ -9,7 +9,7 @@ test.describe('I18n', () => {
 
       await expect(
         page.getByRole('heading', {
-          name: 'Return to the Unbroken Word of the Guru',
+          name: 'Gurbani writing tradition',
         })
       ).toBeVisible();
 
@@ -17,7 +17,7 @@ test.describe('I18n', () => {
 
       await expect(
         page.getByRole('heading', {
-          name: 'गुरु के अविरल शब्द की ओर लौटें',
+          name: 'गुरबाणी लेखन परंपरा',
         })
       ).toBeVisible();
     });
@@ -31,7 +31,7 @@ test.describe('I18n', () => {
 
       await expect(
         page.getByRole('heading', {
-          name: 'ਗੁਰੂ ਦੇ ਅਟੁੱਟ ਸ਼ਬਦ ਵਲ ਵਾਪਸ ਆਓ',
+          name: 'ਗੁਰਬਾਣੀ ਲਿਖਣ ਪਰੰਪਰਾ',
         })
       ).toBeVisible();
     });

@@ -1,8 +1,10 @@
 import type { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import Image from 'next/image';
-import { HomeFooter } from '@/components/home/HomeFooter';
-import { HomeNavbar } from '@/components/home/HomeNavbar';
+import { HomeFooter } from '@/components/v2/home/HomeFooter';
+import { HomeNavbar } from '@/components/v2/home/HomeNavbar';
+import { HomeSection } from '@/components/v2/home/HomeSection';
+import { PageIntro } from '@/components/v2/PageIntro';
 import { Link } from '@/libs/I18nNavigation';
 import { client } from '@/sanity/client';
 import { readSanityImageAlt, urlForImage } from '@/sanity/image';
@@ -12,8 +14,6 @@ import type { BlogPostListItem } from '@/sanity/types';
 type BlogPageProps = {
   params: Promise<{ locale: string }>;
 };
-
-const FONT_DISPLAY = 'var(--font-cormorant), Georgia, serif';
 
 export const revalidate = 3600;
 
@@ -27,56 +27,53 @@ function dateLocaleForAppLocale(locale: string) {
   return 'en-GB';
 }
 
-function BlogHero(props: { heading: string; intro: string }) {
+function BlogPostRow(props: {
+  post: BlogPostListItem;
+  date: string;
+  imageAlt: string;
+  readLabel: string;
+}) {
+  const thumb = urlForImage(props.post.mainImage)
+    ?.width(960)
+    .height(640)
+    .fit('crop')
+    .url();
+
   return (
-    <section
-      style={{
-        background: '#0F2A2A',
-        borderBottom: '1px solid rgba(194,163,107,0.10)',
-        padding: '96px 0 84px',
-      }}
-    >
-      <div style={{ maxWidth: 1180, margin: '0 auto', padding: '0 32px' }}>
-        <div style={{ maxWidth: 720 }}>
-          <div
-            style={{
-              color: '#7FAF9B',
-              fontSize: 10,
-              fontWeight: 500,
-              letterSpacing: '0.14em',
-              marginBottom: 12,
-              textTransform: 'uppercase',
-            }}
+    <article className="group relative grid items-center gap-6 md:grid-cols-12 md:gap-12">
+      {thumb ? (
+        <Image
+          alt={props.imageAlt}
+          src={thumb}
+          width={960}
+          height={640}
+          sizes="(max-width: 768px) 100vw, 470px"
+          className="aspect-3/2 w-full rounded-sm object-cover md:col-span-5"
+        />
+      ) : null}
+      <div className="md:col-span-7">
+        <p className="text-lg text-slate">{props.date}</p>
+        <h2 className="mt-1 font-display text-3xl leading-display md:text-4xl">
+          <Link
+            href={`/blog/${props.post.slug}/`}
+            className="after:absolute after:inset-0"
           >
-            GarhAnand
-          </div>
-          <h1
-            style={{
-              color: '#F5F1E8',
-              fontFamily: FONT_DISPLAY,
-              fontSize: 'clamp(42px,6vw,76px)',
-              fontWeight: 300,
-              letterSpacing: '-0.03em',
-              lineHeight: 1.05,
-              marginBottom: 20,
-            }}
-          >
-            {props.heading}
-          </h1>
-          <p
-            style={{
-              color: 'rgba(245,241,232,0.62)',
-              fontSize: 17,
-              lineHeight: 1.8,
-              margin: 0,
-              maxWidth: 620,
-            }}
-          >
-            {props.intro}
+            {props.post.title}
+          </Link>
+        </h2>
+        {props.post.excerpt ? (
+          <p className="mt-4 max-w-2xl text-lg text-charcoal/80">
+            {props.post.excerpt}
           </p>
-        </div>
+        ) : null}
+        <p
+          aria-hidden
+          className="mt-4 text-lg text-rust underline decoration-rust/40 underline-offset-4 transition-colors duration-300 group-hover:decoration-rust"
+        >
+          {props.readLabel}
+        </p>
       </div>
-    </section>
+    </article>
   );
 }
 
@@ -111,191 +108,32 @@ export default async function BlogPage(props: BlogPageProps) {
     }
   );
 
-  if (posts.length === 0) {
-    return (
-      <div style={{ background: '#0F2A2A' }}>
-        <HomeNavbar />
-        <main style={{ paddingTop: 64 }}>
-          <BlogHero heading={t('heading')} intro={t('intro')} />
-          <section
-            style={{
-              background: '#EAE3D5',
-              borderTop: '1px solid rgba(26,46,46,0.08)',
-              padding: '72px 0 88px',
-            }}
-          >
-            <div style={{ maxWidth: 960, margin: '0 auto', padding: '0 32px' }}>
-              <p
-                style={{
-                  color: 'rgba(26,46,46,0.66)',
-                  fontSize: 18,
-                  lineHeight: 1.75,
-                  margin: 0,
-                }}
-              >
-                {t('empty_message')}
-              </p>
-            </div>
-          </section>
-        </main>
-        <HomeFooter />
-      </div>
-    );
-  }
-
   return (
-    <div style={{ background: '#0F2A2A' }}>
+    <div className="bg-slate">
       <HomeNavbar />
-      <main style={{ paddingTop: 64 }}>
-        <BlogHero heading={t('heading')} intro={t('intro')} />
-
-        <section
-          style={{
-            background: '#EAE3D5',
-            borderTop: '1px solid rgba(26,46,46,0.08)',
-            padding: '72px 0 96px',
-          }}
-        >
-          <div style={{ maxWidth: 1180, margin: '0 auto', padding: '0 32px' }}>
-            <ul
-              style={{
-                display: 'grid',
-                gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
-                gap: 22,
-                listStyle: 'none',
-                margin: 0,
-                padding: 0,
-              }}
-            >
-              {posts.map((post) => {
-                const thumb = urlForImage(post.mainImage)
-                  ?.width(720)
-                  .height(460)
-                  .fit('crop')
-                  .url();
-                const alt =
-                  readSanityImageAlt(post.mainImage) ??
-                  t('post_image_alt', { title: post.title });
-
-                return (
-                  <li key={post._id}>
-                    <article
-                      style={{
-                        background: 'rgba(255,255,255,0.58)',
-                        border: '1px solid rgba(194,163,107,0.18)',
-                        borderRadius: 4,
-                        height: '100%',
-                        overflow: 'hidden',
-                      }}
-                    >
-                      {thumb ? (
-                        <Link
-                          href={`/blog/${post.slug}/`}
-                          style={{
-                            borderBottom: '1px solid rgba(194,163,107,0.12)',
-                            display: 'block',
-                            overflow: 'hidden',
-                          }}
-                        >
-                          <Image
-                            alt={alt}
-                            height={460}
-                            src={thumb}
-                            width={720}
-                            sizes="(max-width: 768px) 100vw, 33vw"
-                            style={{
-                              aspectRatio: '36 / 23',
-                              display: 'block',
-                              filter: 'saturate(0.86)',
-                              height: 'auto',
-                              objectFit: 'cover',
-                              width: '100%',
-                            }}
-                          />
-                        </Link>
-                      ) : (
-                        <div
-                          aria-hidden
-                          style={{
-                            alignItems: 'center',
-                            aspectRatio: '36 / 23',
-                            background: '#0F2A2A',
-                            borderBottom: '1px solid rgba(194,163,107,0.12)',
-                            color: 'rgba(194,163,107,0.28)',
-                            display: 'flex',
-                            fontFamily: 'var(--font-noto-gurmukhi), sans-serif',
-                            fontSize: 58,
-                            justifyContent: 'center',
-                          }}
-                        >
-                          ੴ
-                        </div>
-                      )}
-
-                      <div style={{ padding: '24px 24px 26px' }}>
-                        <p
-                          style={{
-                            color: '#7FAF9B',
-                            fontSize: 10,
-                            fontWeight: 500,
-                            letterSpacing: '0.12em',
-                            margin: '0 0 10px',
-                            textTransform: 'uppercase',
-                          }}
-                        >
-                          {dateFormatter.format(new Date(post.publishedAt))}
-                        </p>
-                        <h2
-                          style={{
-                            color: '#1A2E2E',
-                            fontFamily: FONT_DISPLAY,
-                            fontSize: 24,
-                            fontWeight: 400,
-                            letterSpacing: '-0.01em',
-                            lineHeight: 1.2,
-                            margin: '0 0 12px',
-                          }}
-                        >
-                          <Link
-                            href={`/blog/${post.slug}/`}
-                            style={{ color: 'inherit', textDecoration: 'none' }}
-                          >
-                            {post.title}
-                          </Link>
-                        </h2>
-                        {post.excerpt ? (
-                          <p
-                            style={{
-                              color: 'rgba(26,46,46,0.66)',
-                              fontSize: 15,
-                              lineHeight: 1.7,
-                              margin: '0 0 20px',
-                            }}
-                          >
-                            {post.excerpt}
-                          </p>
-                        ) : null}
-                        <Link
-                          href={`/blog/${post.slug}/`}
-                          style={{
-                            color: '#C2A36B',
-                            fontSize: 12,
-                            fontWeight: 500,
-                            letterSpacing: '0.06em',
-                            textDecoration: 'none',
-                            textTransform: 'uppercase',
-                          }}
-                        >
-                          {t('read_post')}
-                        </Link>
-                      </div>
-                    </article>
-                  </li>
-                );
-              })}
+      <main>
+        <PageIntro heading={t('heading')} intro={t('intro')} />
+        <HomeSection tone="light">
+          {posts.length === 0 ? (
+            <p className="text-xl text-charcoal/80">{t('empty_message')}</p>
+          ) : (
+            <ul className="space-y-14 md:space-y-20">
+              {posts.map((post) => (
+                <li key={post._id}>
+                  <BlogPostRow
+                    post={post}
+                    date={dateFormatter.format(new Date(post.publishedAt))}
+                    imageAlt={
+                      readSanityImageAlt(post.mainImage) ??
+                      t('post_image_alt', { title: post.title })
+                    }
+                    readLabel={t('read_post')}
+                  />
+                </li>
+              ))}
             </ul>
-          </div>
-        </section>
+          )}
+        </HomeSection>
       </main>
       <HomeFooter />
     </div>

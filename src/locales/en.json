@@ -20,11 +20,9 @@
   },
   "HomeNavbar": {
     "home_aria_label": "GarhAnand home",
-    "logo_alt": "GarhAnand logo",
     "brand_name": "GarhAnand",
     "learn": "Learn",
     "activities": "Activities",
-    "missions": "Missions",
     "camps": "Camps",
     "about": "About",
     "blog": "Blog",
@@ -36,75 +34,17 @@
   },
   "HomeHero": {
     "satgur_prasad_image_alt": "Ik Onkar and Satgur Prasad in Gurmukhi calligraphy",
-    "eyebrow": "ੴ   A Sacred Learning Platform",
-    "title_line_1": "Return to the Unbroken",
-    "title_line_2": "Word of the Guru",
+    "heading_line_1": "Gurbani",
+    "heading_line_2": "writing tradition",
     "description": "GarhAnand teaches the ancient art of Larivaar — continuous Gurmukhi script — as a path toward deeper understanding of Gurbani.",
     "primary_cta": "Begin Learning",
-    "secondary_cta": "Our Mission",
-    "mool_mantar_larivaar": "ਸਤਿਨਾਮੁਕਰਤਾਪੁਰਖੁਨਿਰਭਉਨਿਰਵੈਰੁਅਕਾਲਮੂਰਤਿਅਜੂਨੀਸੈਭੰਗੁਰਪ੍ਰਸਾਦਿ",
-    "mool_mantar_caption": "Mool Mantar — Guru Granth Sahib, Ang 1 (Larivaar form)",
-    "scroll_hint": "Scroll"
+    "secondary_cta": "Our Mission"
   },
   "HomeLarivaar": {
     "eyebrow": "Core Feature",
     "title": "Experience Larivaar",
-    "description": "The Guru Granth Sahib was originally composed in continuous, unspaced script. Toggle between Larivaar and Pad Ched to experience both forms. Hover any word to reveal its meaning.",
     "larivaar_toggle": "Larivaar",
     "pad_ched_toggle": "Pad Ched",
-    "source": "Mool Mantar — Guru Granth Sahib, Ang 1",
-    "words": [
-      {
-        "gurmukhi": "ਸਤਿ",
-        "roman": "Sati",
-        "meaning": "Truth, the Eternal"
-      },
-      {
-        "gurmukhi": "ਨਾਮੁ",
-        "roman": "Naamu",
-        "meaning": "The Name"
-      },
-      {
-        "gurmukhi": "ਕਰਤਾ",
-        "roman": "Kartaa",
-        "meaning": "The Creator"
-      },
-      {
-        "gurmukhi": "ਪੁਰਖੁ",
-        "roman": "Purakhu",
-        "meaning": "The All-Pervading Being"
-      },
-      {
-        "gurmukhi": "ਨਿਰਭਉ",
-        "roman": "Nirbhau",
-        "meaning": "Without Fear"
-      },
-      {
-        "gurmukhi": "ਨਿਰਵੈਰੁ",
-        "roman": "Nirvair",
-        "meaning": "Without Enmity"
-      },
-      {
-        "gurmukhi": "ਅਕਾਲ",
-        "roman": "Akaal",
-        "meaning": "Beyond Time"
-      },
-      {
-        "gurmukhi": "ਮੂਰਤਿ",
-        "roman": "Moorati",
-        "meaning": "Embodiment"
-      },
-      {
-        "gurmukhi": "ਅਜੂਨੀ",
-        "roman": "Ajooni",
-        "meaning": "Beyond Birth and Death"
-      },
-      {
-        "gurmukhi": "ਸੈਭੰ",
-        "roman": "Saibhan",
-        "meaning": "Self-Illumined"
-      }
-    ],
     "gurdas_source": "Bhai Gurdas Ji — Vaar 6, Pauri 12",
     "gurdas_words": [
       {
@@ -151,10 +91,6 @@
       {
         "title": "Pad Ched",
         "description": "Modern word-separated form. Accessible but a departure from the original textual tradition."
-      },
-      {
-        "title": "Hover to Learn",
-        "description": "Pause on any word to see its transliteration and meaning. Learning through encounter, not memorisation."
       }
     ],
     "select_description": "The Guru Granth Sahib was originally composed in continuous, unspaced script. Toggle between Larivaar and Pad Ched to experience both forms. Select any word to reveal its meaning.",
@@ -189,21 +125,6 @@
       }
     ],
     "view_photos": "View {count} photos"
-  },
-  "HomeMissions": {
-    "eyebrow": "Upcoming Missions",
-    "title": "Expanding the Seva",
-    "description": "Building dedicated spaces for learning, preserving sacred musical traditions, and training the next generation in the disciplines of the Panth.",
-    "missions": [
-      {
-        "title": "Raag te Saaj",
-        "description": "Promoting the traditional way of Kirtan by teaching Guru ke Raag and Guru ke Saaj."
-      },
-      {
-        "title": "Vidyalay",
-        "description": "Establishing a center to train Sikhs in Gatka, Santhia, Raag Vidya, and Akharkaari."
-      }
-    ]
   },
   "HomeCamps": {
     "eyebrow": "Immersive Learning",
@@ -246,7 +167,6 @@
     "pull_quote_caption": "ਹੱਥਾਂ ਨਾਲ ਗੁਰਬਾਣੀ ਲਿਖਿਆ ਹੱਥ ਪਵਿੱਤਰ ਹੁੰਦੇ ਨੇ।",
     "read_complete_letter": "Read complete letter",
     "close_letter": "Close",
-    "close_letter_aria": "Close Jathedar Ji letter",
     "reflection": "ਹੱਥਾਂ ਨਾਲ ਗੁਰਬਾਣੀ ਲਿਖਿਆ ਹੱਥ ਪਵਿੱਤਰ ਹੁੰਦੇ ਨੇ। ਜੀਵਨ ਚ ਸਹਿਜ ਆਉਂਦਾ ਹੈ। ਗੁਰੂ ਪ੍ਰਤੀ ਪ੍ਰੇਮ ਵੱਧਦਾ ਹੈ।",
     "closing_prayer": "ਅਰਦਾਸ ਹੈ ਕਿ ਮਹਾਰਾਜ ਸੱਚੇ ਪਾਤਸ਼ਾਹ ਕਿਰਪਾ ਬਣਾਈ ਰੱਖਣ ਲਗਾਤਾਰਾ ਚ ਸੇਵਾ ਲੈਂਦੇ ਰਹਿਣ।",
     "closing_line": "ਨੀਚਾ ਅੰਦਰਿ ਨੀਚ ਜਾਤਿ ਨੀਚੀ ਹੂ ਅਤਿ ਨੀਚ",

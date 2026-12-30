@@ -12,12 +12,11 @@ const LOCALE_NAMES: Record<string, string> = {
   pa: 'ਪੰਜਾਬੀ',
 };
 
-export const LocaleSwitcher = (props: { tone?: 'light' | 'dark' | 'v2' }) => {
+export const LocaleSwitcher = (props: { tone?: 'light' | 'v2' }) => {
   const t = useTranslations('LocaleSwitcher');
   const router = useRouter();
   const pathname = usePathname();
   const locale = useLocale();
-  const isDark = props.tone === 'dark';
   const isV2 = props.tone === 'v2';
 
   const handleChange: ChangeEventHandler<HTMLSelectElement> = (event) => {
@@ -39,15 +38,6 @@ export const LocaleSwitcher = (props: { tone?: 'light' | 'dark' | 'v2' }) => {
         isV2
           ? 'min-h-11 cursor-pointer rounded-sm border border-charcoal/40 bg-gold-light px-2 text-base text-charcoal transition-colors duration-300 hover:border-charcoal/60'
           : 'border border-gray-300 font-medium focus:outline-hidden focus-visible:ring-3'
-      }
-      style={
-        isDark
-          ? {
-              background: 'transparent',
-              borderColor: 'rgba(245,241,232,0.35)',
-              color: '#F5F1E8',
-            }
-          : undefined
       }
       aria-label={t('change_language')}
     >

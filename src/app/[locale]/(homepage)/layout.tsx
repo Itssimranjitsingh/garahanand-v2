@@ -6,5 +6,5 @@ export default async function HomepageLayout(props: {
 }) {
   const { locale } = await props.params;
   setRequestLocale(locale);
-  return await props.children;
+  return <div data-design="v2">{props.children}</div>;
 }

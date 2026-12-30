@@ -11,13 +11,13 @@ const MENU_ID = 'home-navbar-menu';
 export function HomeNavbar() {
   const t = useTranslations('HomeNavbar');
   const navLinks = [
-    { label: t('learn'), href: '/v2#learn' },
-    { label: t('activities'), href: '/v2#activities' },
-    { label: t('camps'), href: '/v2#camps' },
-    { label: t('about'), href: '/v2#about' },
-    { label: t('blog'), href: '/v2/blog' },
-    { label: t('team'), href: '/v2/team' },
-    { label: t('rules'), href: '/v2/rules' },
+    { label: t('learn'), href: '/#learn' },
+    { label: t('activities'), href: '/#activities' },
+    { label: t('camps'), href: '/#camps' },
+    { label: t('about'), href: '/#about' },
+    { label: t('blog'), href: '/blog' },
+    { label: t('team'), href: '/team' },
+    { label: t('rules'), href: '/rules' },
   ];
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const closeMenu = () => {
@@ -28,7 +28,7 @@ export function HomeNavbar() {
     <nav className="sticky top-0 z-50 border-b border-charcoal/20 bg-gold-light text-charcoal">
       <div className="mx-auto flex h-18 max-w-[1200px] items-center gap-3 px-5 sm:px-8">
         <Link
-          href="/v2"
+          href="/"
           onClick={closeMenu}
           aria-label={t('home_aria_label')}
           className="mr-auto flex items-center gap-3 font-display text-2xl whitespace-nowrap"
@@ -61,7 +61,7 @@ export function HomeNavbar() {
           ))}
           <li className="mt-4 lg:mt-0">
             <Link
-              href="/v2#seva"
+              href="/#seva"
               onClick={closeMenu}
               className="flex min-h-12 items-center justify-center rounded-sm bg-slate px-6 text-lg font-medium text-paper transition-colors duration-300 hover:bg-ink lg:min-h-11 lg:px-5 lg:text-[17px]"
             >
