@@ -24,6 +24,32 @@ export const TEAM_MEMBERS = [
     imagePosition: 'top',
   },
   {
+    name: 'Nitjap Kaur',
+    role: 'Founding member',
+    zone: 'Chandigarh zone',
+    summary:
+      'Founding member supporting camps, universities, and the Akharkari mission.',
+    bio: [
+      'Nitjap Kaur is from Jalandhar. She has completed her MBA and currently works in the corporate sector.',
+      'Associated with the organization and its likharis since 2016, she is a founding member who has witnessed GarhAnand’s journey and growth under Maharaj’s blessings.',
+      'She believes Akharkari, the writing of Gurbani, is a divine art that happens only through Maharaj’s kirpa and grace. For her, Maharaj guides the sevadar by holding their hand and making them write.',
+      'Her role has remained seva-driven, from volunteering at camps in gurdwaras and universities to contributing to the organization’s wider vision and mission.',
+    ],
+  },
+  {
+    name: 'Inderjeet Singh',
+    role: 'Volunteer sevadar',
+    zone: 'Europe zone',
+    summary:
+      'Medical doctor in Germany and dedicated GarhAnand volunteer since 2021.',
+    bio: [
+      'Dr. Inderjeet Singh is a medical doctor currently residing in Germany, where he is advancing his career in Internal Medicine with a focused specialization in Cardiology.',
+      'Since 2021, he has been a dedicated member of GarhAnand, volunteering his time and energy in support of the organization’s mission and activities.',
+    ],
+    image: '/assets/others/inderjeet-singh.jpg',
+    imagePosition: 'top',
+  },
+  {
     name: 'Kamaldeep Singh',
     role: 'Akharkari teacher and technical sevadar',
     zone: 'Bhopal and Delhi zone',
@@ -46,36 +72,12 @@ export const TEAM_MEMBERS = [
     imagePosition: 'top',
   },
   {
-    name: 'Inderjeet Singh',
-    role: 'Volunteer sevadar',
-    zone: 'Europe zone',
-    summary:
-      'Medical doctor in Germany and dedicated GarhAnand volunteer since 2021.',
-    bio: [
-      'Dr. Inderjeet Singh is a medical doctor currently residing in Germany, where he is advancing his career in Internal Medicine with a focused specialization in Cardiology.',
-      'Since 2021, he has been a dedicated member of GarhAnand, volunteering his time and energy in support of the organization’s mission and activities.',
-    ],
-  },
-  {
     name: 'Prabhpreet Singh',
     zone: 'Canada zone',
   },
   {
     name: 'Jasraj Singh',
     zone: 'Canada zone',
-  },
-  {
-    name: 'Nitjap Kaur',
-    role: 'Founding member',
-    zone: 'Chandigarh zone',
-    summary:
-      'Founding member supporting camps, universities, and the Akharkari mission.',
-    bio: [
-      'Nitjap Kaur is from Jalandhar. She has completed her MBA and currently works in the corporate sector.',
-      'Associated with the organization and its likharis since 2016, she is a founding member who has witnessed GarhAnand’s journey and growth under Maharaj’s blessings.',
-      'She believes Akharkari, the writing of Gurbani, is a divine art that happens only through Maharaj’s kirpa and grace. For her, Maharaj guides the sevadar by holding their hand and making them write.',
-      'Her role has remained seva-driven, from volunteering at camps in gurdwaras and universities to contributing to the organization’s wider vision and mission.',
-    ],
   },
   {
     name: 'Amrit Kaur',
