@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { routing } from '@/libs/I18nRouting';
-import { getI18nPath } from './Helpers';
+import { getDateLocale, getI18nPath } from './Helpers';
 
 describe('Helpers', () => {
   describe('getI18nPath', () => {
@@ -16,6 +16,16 @@ describe('Helpers', () => {
       const locale = 'hi';
 
       expect(getI18nPath(url, locale)).toMatch(/^\/hi/u);
+    });
+  });
+
+  describe('getDateLocale', () => {
+    it('returns the regional locale for each app language', () => {
+      expect(['pa', 'hi', 'en'].map(getDateLocale)).toStrictEqual([
+        'pa-Guru-IN',
+        'hi-IN',
+        'en-GB',
+      ]);
     });
   });
 });

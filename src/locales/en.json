@@ -40,6 +40,11 @@
     "primary_cta": "Begin Learning",
     "secondary_cta": "Our Mission"
   },
+  "HomeAnnouncements": {
+    "eyebrow": "Latest news",
+    "title": "Announcements",
+    "read_more": "Read more"
+  },
   "HomeManuscripts": {
     "title": "Larivaar in the manuscripts",
     "description": "Before print, Gurbani was copied by hand, one letter after another with no gaps between words. Select a page to see the writing up close.",

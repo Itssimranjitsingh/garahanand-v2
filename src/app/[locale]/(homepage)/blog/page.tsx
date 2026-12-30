@@ -10,22 +10,13 @@ import { client } from '@/sanity/client';
 import { readSanityImageAlt, urlForImage } from '@/sanity/image';
 import { BLOG_POSTS_QUERY } from '@/sanity/queries';
 import type { BlogPostListItem } from '@/sanity/types';
+import { getDateLocale } from '@/utils/Helpers';
 
 type BlogPageProps = {
   params: Promise<{ locale: string }>;
 };
 
 export const revalidate = 3600;
-
-function dateLocaleForAppLocale(locale: string) {
-  if (locale === 'hi') {
-    return 'hi-IN';
-  }
-  if (locale === 'pa') {
-    return 'pa-Guru-IN';
-  }
-  return 'en-GB';
-}
 
 function BlogPostRow(props: {
   post: BlogPostListItem;
@@ -101,12 +92,9 @@ export default async function BlogPage(props: BlogPageProps) {
   });
 
   const posts = await client.fetch<BlogPostListItem[]>(BLOG_POSTS_QUERY);
-  const dateFormatter = new Intl.DateTimeFormat(
-    dateLocaleForAppLocale(locale),
-    {
-      dateStyle: 'long',
-    }
-  );
+  const dateFormatter = new Intl.DateTimeFormat(getDateLocale(locale), {
+    dateStyle: 'long',
+  });
 
   return (
     <div className="bg-slate">

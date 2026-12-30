@@ -21,7 +21,7 @@ export const Env = createEnv({
   },
   client: {
     NEXT_PUBLIC_APP_URL: z.string().optional(),
-    NEXT_PUBLIC_SANITY_PROJECT_ID: publicStringWithDefault('zo7e2cg5'),
+    NEXT_PUBLIC_SANITY_PROJECT_ID: publicStringWithDefault('1o6tyqat'),
     NEXT_PUBLIC_SANITY_DATASET: publicStringWithDefault('production'),
     NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY: z.string().min(1),
     NEXT_PUBLIC_LOGGING_LEVEL: z

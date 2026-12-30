@@ -11,6 +11,7 @@ import { client } from '@/sanity/client';
 import { readSanityImageAlt, urlForImage } from '@/sanity/image';
 import { BLOG_POST_BY_SLUG_QUERY, BLOG_SLUGS_QUERY } from '@/sanity/queries';
 import type { BlogPostDetail } from '@/sanity/types';
+import { getDateLocale } from '@/utils/Helpers';
 
 type BlogPostPageProps = {
   params: Promise<{ locale: string; slug: string }>;
@@ -18,16 +19,6 @@ type BlogPostPageProps = {
 
 export const revalidate = 3600;
 export const dynamicParams = true;
-
-function dateLocaleForAppLocale(locale: string) {
-  if (locale === 'hi') {
-    return 'hi-IN';
-  }
-  if (locale === 'pa') {
-    return 'pa-Guru-IN';
-  }
-  return 'en-GB';
-}
 
 export async function generateStaticParams() {
   const slugs = await client.fetch<string[]>(BLOG_SLUGS_QUERY);
@@ -83,12 +74,9 @@ export default async function BlogPostPage(props: BlogPostPageProps) {
     notFound();
   }
 
-  const dateFormatter = new Intl.DateTimeFormat(
-    dateLocaleForAppLocale(locale),
-    {
-      dateStyle: 'long',
-    }
-  );
+  const dateFormatter = new Intl.DateTimeFormat(getDateLocale(locale), {
+    dateStyle: 'long',
+  });
 
   const hero = urlForImage(post.mainImage)
     ?.width(1200)

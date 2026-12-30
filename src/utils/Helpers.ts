@@ -26,3 +26,18 @@ export const getI18nPath = (url: string, locale: string) => {
 
   return `/${locale}${url}`;
 };
+
+/**
+ * Maps an app locale to the regional locale used for formatting dates.
+ * @param locale - The active locale identifier.
+ * @returns The BCP 47 tag to pass to `Intl.DateTimeFormat`.
+ */
+export const getDateLocale = (locale: string) => {
+  if (locale === 'hi') {
+    return 'hi-IN';
+  }
+  if (locale === 'pa') {
+    return 'pa-Guru-IN';
+  }
+  return 'en-GB';
+};

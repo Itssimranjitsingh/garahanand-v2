@@ -13,3 +13,11 @@ export type BlogPostListItem = {
 export type BlogPostDetail = BlogPostListItem & {
   body: PortableTextBlock[];
 };
+
+export type Announcement = {
+  _id: string;
+  title: string;
+  message: string | null;
+  publishedAt: string;
+  link: string | null;
+};
