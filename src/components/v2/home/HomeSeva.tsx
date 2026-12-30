@@ -8,7 +8,7 @@ import { HomeSection } from '@/components/v2/home/HomeSection';
 import { Link } from '@/libs/I18nNavigation';
 
 const PRESETS = ['501', '1101', '2101'];
-const WHATSAPP_RECEIPT_URL = 'https://wa.me/919115551699';
+const WHATSAPP_RECEIPT_URL = 'https://wa.me/917508581008';
 const MONTHLY_LABEL_ID = 'seva-monthly-label';
 
 function AmountButton(props: {

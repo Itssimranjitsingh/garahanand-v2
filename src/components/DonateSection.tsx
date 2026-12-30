@@ -1,7 +1,7 @@
 import { getTranslations } from 'next-intl/server';
 import Image from 'next/image';
 
-const WHATSAPP_RECEIPT_URL = 'https://wa.me/919115551699';
+const WHATSAPP_RECEIPT_URL = 'https://wa.me/917508581008';
 
 type DonateSectionProps = {
   locale: string;
