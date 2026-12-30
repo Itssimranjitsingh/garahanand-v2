@@ -1,6 +1,6 @@
 const TONES = {
-  dark: 'bg-primary text-cream',
-  light: 'bg-sand text-pine',
+  dark: 'bg-slate text-paper',
+  light: 'bg-paper text-charcoal',
 };
 
 export type SectionTone = keyof typeof TONES;

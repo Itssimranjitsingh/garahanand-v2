@@ -46,10 +46,10 @@ function ActivityCard(props: { activity: Activity; onOpen: () => void }) {
       <span className="mt-5 font-display text-2xl leading-snug font-medium">
         {props.activity.title}
       </span>
-      <span className="mt-2 mb-4 text-lg leading-relaxed text-pine/80">
+      <span className="mt-2 mb-4 text-lg leading-relaxed text-charcoal/80">
         {props.activity.description}
       </span>
-      <span className="mt-auto text-lg text-bronze underline decoration-bronze/40 underline-offset-4 transition-colors duration-300 group-hover:decoration-bronze">
+      <span className="mt-auto text-lg text-rust underline decoration-rust/40 underline-offset-4 transition-colors duration-300 group-hover:decoration-rust">
         {t('view_photos', {
           count: GALLERY_IMAGES[props.activity.category].length,
         })}
@@ -140,7 +140,7 @@ export function HomeActivities() {
                 width={640}
                 height={480}
                 sizes="(max-width: 768px) 50vw, 320px"
-                className="aspect-4/3 w-full rounded-sm bg-sand object-cover"
+                className="aspect-4/3 w-full rounded-sm bg-paper object-cover"
               />
             ))}
           </div>

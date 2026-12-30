@@ -105,6 +105,44 @@
         "meaning": "Self-Illumined"
       }
     ],
+    "gurdas_source": "Bhai Gurdas Ji — Vaar 6, Pauri 12",
+    "gurdas_words": [
+      {
+        "gurmukhi": "ਗੁਰਬਾਣੀ",
+        "roman": "Gurbaani",
+        "meaning": "The Guru's word"
+      },
+      {
+        "gurmukhi": "ਲਿਖਿ",
+        "roman": "Likhi",
+        "meaning": "Having written, by hand"
+      },
+      {
+        "gurmukhi": "ਪੋਥੀਆ",
+        "roman": "Potheeaa",
+        "meaning": "Volumes of scripture"
+      },
+      {
+        "gurmukhi": "ਤਾਲ",
+        "roman": "Taal",
+        "meaning": "Hand cymbals"
+      },
+      {
+        "gurmukhi": "ਮ੍ਰਿਦੰਗ",
+        "roman": "Mridang",
+        "meaning": "A two-headed drum"
+      },
+      {
+        "gurmukhi": "ਰਬਾਬ",
+        "roman": "Rabaab",
+        "meaning": "Rabab, a plucked string instrument"
+      },
+      {
+        "gurmukhi": "ਵਜਾਵੈ",
+        "roman": "Vajaavai",
+        "meaning": "Plays"
+      }
+    ],
     "cards": [
       {
         "title": "Larivaar",

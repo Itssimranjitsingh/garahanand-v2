@@ -52,7 +52,7 @@ function BlogPostRow(props: {
         />
       ) : null}
       <div className="md:col-span-7">
-        <p className="text-lg text-moss">{props.date}</p>
+        <p className="text-lg text-slate">{props.date}</p>
         <h2 className="mt-1 font-display text-3xl leading-display md:text-4xl">
           <Link
             href={`/v2/blog/${props.post.slug}/`}
@@ -62,13 +62,13 @@ function BlogPostRow(props: {
           </Link>
         </h2>
         {props.post.excerpt ? (
-          <p className="mt-4 max-w-2xl text-lg text-pine/80">
+          <p className="mt-4 max-w-2xl text-lg text-charcoal/80">
             {props.post.excerpt}
           </p>
         ) : null}
         <p
           aria-hidden
-          className="mt-4 text-lg text-bronze underline decoration-bronze/40 underline-offset-4 transition-colors duration-300 group-hover:decoration-bronze"
+          className="mt-4 text-lg text-rust underline decoration-rust/40 underline-offset-4 transition-colors duration-300 group-hover:decoration-rust"
         >
           {props.readLabel}
         </p>
@@ -109,13 +109,13 @@ export default async function BlogPage(props: BlogPageProps) {
   );
 
   return (
-    <div className="bg-primary">
+    <div className="bg-slate">
       <HomeNavbar />
       <main>
         <PageIntro heading={t('heading')} intro={t('intro')} />
         <HomeSection tone="light">
           {posts.length === 0 ? (
-            <p className="text-xl text-pine/80">{t('empty_message')}</p>
+            <p className="text-xl text-charcoal/80">{t('empty_message')}</p>
           ) : (
             <ul className="space-y-14 md:space-y-20">
               {posts.map((post) => (

@@ -53,7 +53,7 @@ export async function HomeMissions() {
               <h3 className="font-display text-3xl leading-display md:text-4xl">
                 {mission.title}
               </h3>
-              <p className="mt-4 max-w-md text-xl text-cream/75">
+              <p className="mt-4 max-w-md text-xl text-paper/75">
                 {mission.description}
               </p>
             </div>

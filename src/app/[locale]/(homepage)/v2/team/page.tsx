@@ -21,7 +21,7 @@ export default async function TeamPage(props: TeamPageProps) {
   setRequestLocale(locale);
 
   return (
-    <div className="bg-primary">
+    <div className="bg-slate">
       <HomeNavbar />
       <main>
         <PageIntro

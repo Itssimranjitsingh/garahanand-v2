@@ -44,9 +44,9 @@ export function VolunteerForm() {
         setWhatsAppUrl(url);
         window.open(url, '_blank', 'noopener,noreferrer');
       }}
-      className="space-y-8 rounded-sm bg-cream px-5 py-8 sm:p-10"
+      className="space-y-8 rounded-sm bg-white px-5 py-8 sm:p-10"
     >
-      <p className="text-base text-pine/75">{t('required_note')}</p>
+      <p className="text-base text-charcoal/75">{t('required_note')}</p>
       <div className="grid gap-6 sm:grid-cols-2">
         <TextField
           name="name"
@@ -121,12 +121,12 @@ export function VolunteerForm() {
         hint={t('message_hint')}
       />
       <div>
-        <button type="submit" className={`w-full ${buttonStyles.solidLight}`}>
+        <button type="submit" className={`w-full ${buttonStyles.primary}`}>
           {t('submit')}
         </button>
         <div
           aria-live="polite"
-          className="mt-3 text-center text-base text-pine/75"
+          className="mt-3 text-center text-base text-charcoal/75"
         >
           {whatsAppUrl ? (
             <>
@@ -135,7 +135,7 @@ export function VolunteerForm() {
                 href={whatsAppUrl}
                 target="_blank"
                 rel="noreferrer noopener"
-                className="mt-2 inline-block text-lg text-bronze underline decoration-bronze/40 underline-offset-4 transition-colors duration-300 hover:decoration-bronze"
+                className="mt-2 inline-block text-lg text-rust underline decoration-rust/40 underline-offset-4 transition-colors duration-300 hover:decoration-rust"
               >
                 {t('open_whatsapp')}
               </a>

@@ -37,7 +37,7 @@ export const LocaleSwitcher = (props: { tone?: 'light' | 'dark' | 'v2' }) => {
       onChange={handleChange}
       className={
         isV2
-          ? 'min-h-11 cursor-pointer rounded-sm border border-cream/30 bg-deep px-2 text-base text-cream transition-colors duration-300 hover:border-cream/60'
+          ? 'min-h-11 cursor-pointer rounded-sm border border-charcoal/40 bg-gold-light px-2 text-base text-charcoal transition-colors duration-300 hover:border-charcoal/60'
           : 'border border-gray-300 font-medium focus:outline-hidden focus-visible:ring-3'
       }
       style={

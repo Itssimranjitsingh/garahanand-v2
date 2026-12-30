@@ -333,6 +333,44 @@
         "meaning": "स्वयं प्रकाशित"
       }
     ],
+    "gurdas_source": "भाई गुरदास जी — वार 6, पउड़ी 12",
+    "gurdas_words": [
+      {
+        "gurmukhi": "ਗੁਰਬਾਣੀ",
+        "roman": "Gurbaani",
+        "meaning": "गुरु की वाणी"
+      },
+      {
+        "gurmukhi": "ਲਿਖਿ",
+        "roman": "Likhi",
+        "meaning": "लिखकर"
+      },
+      {
+        "gurmukhi": "ਪੋਥੀਆ",
+        "roman": "Potheeaa",
+        "meaning": "पोथियाँ, धार्मिक ग्रंथ"
+      },
+      {
+        "gurmukhi": "ਤਾਲ",
+        "roman": "Taal",
+        "meaning": "ताल, छैने"
+      },
+      {
+        "gurmukhi": "ਮ੍ਰਿਦੰਗ",
+        "roman": "Mridang",
+        "meaning": "मृदंग, दो मुख वाला ढोल"
+      },
+      {
+        "gurmukhi": "ਰਬਾਬ",
+        "roman": "Rabaab",
+        "meaning": "रबाब, तार वाला वाद्य"
+      },
+      {
+        "gurmukhi": "ਵਜਾਵੈ",
+        "roman": "Vajaavai",
+        "meaning": "बजाता है"
+      }
+    ],
     "cards": [
       {
         "title": "लारिवार",

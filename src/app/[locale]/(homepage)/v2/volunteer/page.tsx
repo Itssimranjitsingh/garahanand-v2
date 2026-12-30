@@ -31,7 +31,7 @@ export default async function VolunteerPage(props: VolunteerPageProps) {
   const t = await getTranslations('VolunteerPage');
 
   return (
-    <div className="bg-primary">
+    <div className="bg-slate">
       <HomeNavbar />
       <main>
         <PageIntro

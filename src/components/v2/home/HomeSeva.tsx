@@ -23,8 +23,8 @@ function AmountButton(props: {
       onClick={props.onClick}
       className={`min-h-12 cursor-pointer rounded-sm border text-lg font-medium transition-colors duration-300 ${
         props.isActive
-          ? 'border-pine bg-pine text-cream'
-          : 'border-pine/30 hover:bg-pine/5'
+          ? 'border-charcoal bg-charcoal text-paper'
+          : 'border-charcoal/30 hover:bg-charcoal/5'
       }`}
     >
       {props.children}
@@ -75,7 +75,7 @@ function AmountPicker() {
           onChange={(event) => {
             setCustom(event.target.value);
           }}
-          className="mt-3 min-h-12 w-full rounded-sm border border-pine/40 px-4 text-lg placeholder:text-pine/70"
+          className="mt-3 min-h-12 w-full rounded-sm border border-charcoal/40 px-4 text-lg placeholder:text-charcoal/70"
         />
       ) : null}
 
@@ -89,11 +89,11 @@ function AmountPicker() {
             setIsMonthly(!isMonthly);
           }}
           className={`h-7 w-12 shrink-0 cursor-pointer rounded-full p-1 transition-colors duration-300 ${
-            isMonthly ? 'bg-moss' : 'bg-pine/45'
+            isMonthly ? 'bg-slate' : 'bg-charcoal/45'
           }`}
         >
           <span
-            className={`block size-5 rounded-full bg-cream transition-transform duration-300 ${
+            className={`block size-5 rounded-full bg-white transition-transform duration-300 ${
               isMonthly ? 'translate-x-5' : ''
             }`}
           />
@@ -115,13 +115,13 @@ function BankDetails() {
   ];
 
   return (
-    <div className="grid items-center gap-8 border-t border-pine/15 pt-8 sm:grid-cols-[1fr_auto]">
+    <div className="grid items-center gap-8 border-t border-charcoal/15 pt-8 sm:grid-cols-[1fr_auto]">
       <div>
         <h3 className="font-display text-2xl">{t('bank_heading')}</h3>
         <dl className="mt-4 space-y-3">
           {details.map((detail) => (
             <div key={detail.label}>
-              <dt className="text-base text-pine/75">{detail.label}</dt>
+              <dt className="text-base text-charcoal/75">{detail.label}</dt>
               <dd className="text-xl leading-snug wrap-anywhere tabular-nums">
                 {detail.value}
               </dd>
@@ -132,7 +132,7 @@ function BankDetails() {
           href={WHATSAPP_RECEIPT_URL}
           target="_blank"
           rel="noreferrer noopener"
-          className="mt-5 inline-block text-lg text-bronze underline decoration-bronze/40 underline-offset-4 transition-colors duration-300 hover:decoration-bronze"
+          className="mt-5 inline-block text-lg text-rust underline decoration-rust/40 underline-offset-4 transition-colors duration-300 hover:decoration-rust"
         >
           {t('whatsapp_receipt')}
         </a>
@@ -158,12 +158,12 @@ function SevaThanks(props: { onReturn: () => void }) {
         <h2 className="font-display text-4xl leading-display tracking-display md:text-5xl">
           {t('success_title')}
         </h2>
-        <p className="mt-6 text-xl text-pine/80">{t('success_message')}</p>
+        <p className="mt-6 text-xl text-charcoal/80">{t('success_message')}</p>
         <figure className="mt-10">
           <blockquote className="font-display text-2xl leading-relaxed italic">
             “{t('success_quote')}”
           </blockquote>
-          <figcaption className="mt-2 text-lg text-bronze">
+          <figcaption className="mt-2 text-lg text-rust">
             {t('success_quote_source')}
           </figcaption>
         </figure>
@@ -198,18 +198,18 @@ export function HomeSeva() {
     <HomeSection id="seva" tone="light">
       <div className="grid gap-12 lg:grid-cols-[1fr_1.35fr] lg:gap-20">
         <div>
-          <p className="mb-2 font-display text-lg text-bronze italic">
+          <p className="mb-2 font-display text-lg text-rust italic">
             {t('eyebrow')}
           </p>
           <h2 className="font-display text-4xl leading-display tracking-display text-balance md:text-5xl">
             {t('title')}
           </h2>
-          <p className="mt-6 text-lg text-pine/80">{t('description')}</p>
+          <p className="mt-6 text-lg text-charcoal/80">{t('description')}</p>
 
           <h3 className="mt-10 font-display text-2xl">
             {t('supports_heading')}
           </h3>
-          <ul className="mt-3 list-disc space-y-2 pl-5 text-lg text-pine/80 marker:text-bronze">
+          <ul className="mt-3 list-disc space-y-2 pl-5 text-lg text-charcoal/80 marker:text-rust">
             {supports.map((item) => (
               <li key={item}>{item}</li>
             ))}
@@ -218,7 +218,7 @@ export function HomeSeva() {
           <h3 className="mt-10 font-display text-2xl">
             {t('volunteer_heading')}
           </h3>
-          <p className="mt-3 text-lg text-pine/80">
+          <p className="mt-3 text-lg text-charcoal/80">
             {t('volunteer_description')}
           </p>
           <Link
@@ -229,7 +229,7 @@ export function HomeSeva() {
           </Link>
         </div>
 
-        <div className="space-y-8 rounded-sm bg-cream px-5 py-8 sm:p-10">
+        <div className="space-y-8 rounded-sm bg-white px-5 py-8 sm:p-10">
           <AmountPicker />
           <BankDetails />
           <div>
@@ -238,11 +238,11 @@ export function HomeSeva() {
               onClick={() => {
                 setIsSubmitted(true);
               }}
-              className={`w-full ${buttonStyles.solidLight}`}
+              className={`w-full ${buttonStyles.primary}`}
             >
               {t('submit')}
             </button>
-            <p className="mt-3 text-center text-base text-pine/75">
+            <p className="mt-3 text-center text-base text-charcoal/75">
               {t('payment_note')}
             </p>
           </div>

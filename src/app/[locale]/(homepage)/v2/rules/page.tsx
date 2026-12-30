@@ -30,7 +30,7 @@ export default async function RulesPage(props: RulesPageProps) {
   const t = await getTranslations('RulesPage');
 
   return (
-    <div className="bg-primary">
+    <div className="bg-slate">
       <HomeNavbar />
       <main>
         <PageIntro

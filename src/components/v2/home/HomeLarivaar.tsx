@@ -27,7 +27,7 @@ function ModeButton(props: {
       aria-pressed={props.isActive}
       onClick={props.onClick}
       className={`min-h-11 cursor-pointer rounded-sm px-6 text-lg transition-colors duration-300 ${
-        props.isActive ? 'bg-sage text-deep' : 'text-cream/80 hover:text-cream'
+        props.isActive ? 'bg-gold text-ink' : 'text-paper/80 hover:text-paper'
       }`}
     >
       {props.children}
@@ -39,54 +39,39 @@ export function HomeLarivaar() {
   const t = useTranslations('HomeLarivaar');
   const words: LarivaarWord[] = [
     {
-      gurmukhi: t('words.0.gurmukhi'),
-      roman: t('words.0.roman'),
-      meaning: t('words.0.meaning'),
+      gurmukhi: t('gurdas_words.0.gurmukhi'),
+      roman: t('gurdas_words.0.roman'),
+      meaning: t('gurdas_words.0.meaning'),
     },
     {
-      gurmukhi: t('words.1.gurmukhi'),
-      roman: t('words.1.roman'),
-      meaning: t('words.1.meaning'),
+      gurmukhi: t('gurdas_words.1.gurmukhi'),
+      roman: t('gurdas_words.1.roman'),
+      meaning: t('gurdas_words.1.meaning'),
     },
     {
-      gurmukhi: t('words.2.gurmukhi'),
-      roman: t('words.2.roman'),
-      meaning: t('words.2.meaning'),
+      gurmukhi: t('gurdas_words.2.gurmukhi'),
+      roman: t('gurdas_words.2.roman'),
+      meaning: t('gurdas_words.2.meaning'),
     },
     {
-      gurmukhi: t('words.3.gurmukhi'),
-      roman: t('words.3.roman'),
-      meaning: t('words.3.meaning'),
+      gurmukhi: t('gurdas_words.3.gurmukhi'),
+      roman: t('gurdas_words.3.roman'),
+      meaning: t('gurdas_words.3.meaning'),
     },
     {
-      gurmukhi: t('words.4.gurmukhi'),
-      roman: t('words.4.roman'),
-      meaning: t('words.4.meaning'),
+      gurmukhi: t('gurdas_words.4.gurmukhi'),
+      roman: t('gurdas_words.4.roman'),
+      meaning: t('gurdas_words.4.meaning'),
     },
     {
-      gurmukhi: t('words.5.gurmukhi'),
-      roman: t('words.5.roman'),
-      meaning: t('words.5.meaning'),
+      gurmukhi: t('gurdas_words.5.gurmukhi'),
+      roman: t('gurdas_words.5.roman'),
+      meaning: t('gurdas_words.5.meaning'),
     },
     {
-      gurmukhi: t('words.6.gurmukhi'),
-      roman: t('words.6.roman'),
-      meaning: t('words.6.meaning'),
-    },
-    {
-      gurmukhi: t('words.7.gurmukhi'),
-      roman: t('words.7.roman'),
-      meaning: t('words.7.meaning'),
-    },
-    {
-      gurmukhi: t('words.8.gurmukhi'),
-      roman: t('words.8.roman'),
-      meaning: t('words.8.meaning'),
-    },
-    {
-      gurmukhi: t('words.9.gurmukhi'),
-      roman: t('words.9.roman'),
-      meaning: t('words.9.meaning'),
+      gurmukhi: t('gurdas_words.6.gurmukhi'),
+      roman: t('gurdas_words.6.roman'),
+      meaning: t('gurdas_words.6.meaning'),
     },
   ];
   const infoCards: InfoCard[] = [
@@ -106,6 +91,8 @@ export function HomeLarivaar() {
   const [isLarivaar, setIsLarivaar] = useState(true);
   const [selectedIndex, setSelectedIndex] = useState(0);
   const selectedWord = words[selectedIndex];
+  /** Kept inside the last word's button so it never wraps onto its own line. */
+  const endMark = isLarivaar ? '॥' : '\u00A0।';
 
   return (
     <HomeSection id="learn" tone="dark">
@@ -116,9 +103,9 @@ export function HomeLarivaar() {
         description={t('select_description')}
       />
 
-      <div className="rounded-sm bg-raised px-5 py-8 sm:px-10 md:py-12">
+      <div className="rounded-sm bg-ink px-5 py-8 sm:px-10 md:py-12">
         <div className="flex flex-wrap items-center justify-between gap-4">
-          <div className="inline-flex gap-1 rounded-sm bg-deep p-1">
+          <div className="inline-flex gap-1 rounded-sm bg-slate p-1">
             <ModeButton
               isActive={isLarivaar}
               onClick={() => {
@@ -136,7 +123,7 @@ export function HomeLarivaar() {
               {t('pad_ched_toggle')}
             </ModeButton>
           </div>
-          <p className="text-base text-gold">{t('source')}</p>
+          <p className="text-base text-gold">{t('gurdas_source')}</p>
         </div>
 
         <div
@@ -156,9 +143,10 @@ export function HomeLarivaar() {
               }}
               className={`cursor-pointer transition-all duration-300 ${
                 isLarivaar ? 'mr-0' : 'mr-[0.35em]'
-              } ${selectedIndex === index ? 'text-gold' : 'text-cream'}`}
+              } ${selectedIndex === index ? 'text-gold' : 'text-paper'}`}
             >
               {word.gurmukhi}
+              {index === words.length - 1 ? endMark : null}
             </button>
           ))}
         </div>
@@ -172,7 +160,7 @@ export function HomeLarivaar() {
               {selectedWord.gurmukhi}
             </span>
             <span className="italic">{selectedWord.roman}</span>
-            <span className="text-cream/80">{selectedWord.meaning}</span>
+            <span className="text-paper/80">{selectedWord.meaning}</span>
           </p>
         ) : null}
       </div>
@@ -181,7 +169,7 @@ export function HomeLarivaar() {
         {infoCards.map((card) => (
           <div key={card.title}>
             <dt className="font-display text-2xl">{card.title}</dt>
-            <dd className="mt-2 text-lg text-cream/75">{card.description}</dd>
+            <dd className="mt-2 text-lg text-paper/75">{card.description}</dd>
           </div>
         ))}
       </dl>

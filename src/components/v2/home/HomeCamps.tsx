@@ -44,20 +44,20 @@ export function HomeCamps() {
         {camps.map((camp) => (
           <li
             key={camp.title}
-            className="grid gap-x-10 gap-y-3 border-t border-pine/15 py-8 md:grid-cols-[7rem_1fr_1.3fr] md:py-10"
+            className="grid gap-x-10 gap-y-3 border-t border-charcoal/15 py-8 md:grid-cols-[7rem_1fr_1.3fr] md:py-10"
           >
-            <p className="font-display text-3xl leading-display text-bronze">
+            <p className="font-display text-3xl leading-display text-rust">
               {camp.year}
             </p>
             <div>
               <h3 className="font-display text-3xl leading-display">
                 {camp.title}
               </h3>
-              <p className="mt-2 text-lg text-moss">
+              <p className="mt-2 text-lg text-slate">
                 {camp.location} · {camp.days}
               </p>
             </div>
-            <p className="max-w-xl text-lg text-pine/80">{camp.snippet}</p>
+            <p className="max-w-xl text-lg text-charcoal/80">{camp.snippet}</p>
           </li>
         ))}
       </ol>
@@ -66,7 +66,7 @@ export function HomeCamps() {
         <blockquote className="font-display text-2xl leading-relaxed text-balance italic md:text-3xl md:leading-relaxed">
           “{t('quote')}”
         </blockquote>
-        <figcaption className="mt-5 text-lg text-bronze">
+        <figcaption className="mt-5 text-lg text-rust">
           {t('quote_attribution')}
         </figcaption>
       </figure>

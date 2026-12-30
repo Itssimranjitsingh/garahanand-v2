@@ -26,7 +26,7 @@ export function HomeNavbar() {
   };
 
   return (
-    <nav className="sticky top-0 z-50 border-b border-gold/15 bg-deep text-cream">
+    <nav className="sticky top-0 z-50 border-b border-charcoal/20 bg-gold-light text-charcoal">
       <div className="mx-auto flex h-18 max-w-[1200px] items-center gap-3 px-5 sm:px-8">
         <Link
           href="/v2"
@@ -47,14 +47,14 @@ export function HomeNavbar() {
 
         <ul
           id={MENU_ID}
-          className={`${isMenuOpen ? 'flex' : 'hidden'} absolute inset-x-0 top-full max-h-[calc(100dvh-4.5rem)] flex-col overflow-y-auto border-b border-gold/15 bg-deep px-5 pt-2 pb-6 sm:px-8 lg:static lg:flex lg:flex-row lg:items-center lg:gap-6 lg:overflow-visible lg:border-0 lg:p-0`}
+          className={`${isMenuOpen ? 'flex' : 'hidden'} absolute inset-x-0 top-full max-h-[calc(100dvh-4.5rem)] flex-col overflow-y-auto border-b border-charcoal/20 bg-gold-light px-5 pt-2 pb-6 sm:px-8 lg:static lg:flex lg:flex-row lg:items-center lg:gap-6 lg:overflow-visible lg:border-0 lg:p-0`}
         >
           {navLinks.map((link) => (
             <li key={link.href}>
               <Link
                 href={link.href}
                 onClick={closeMenu}
-                className="block py-3 text-xl text-cream/80 transition-colors duration-300 hover:text-cream lg:py-2 lg:text-[17px]"
+                className="block py-3 text-xl decoration-charcoal/60 underline-offset-4 hover:underline lg:py-2 lg:text-[17px]"
               >
                 {link.label}
               </Link>
@@ -64,7 +64,7 @@ export function HomeNavbar() {
             <Link
               href="/v2#seva"
               onClick={closeMenu}
-              className="flex min-h-12 items-center justify-center rounded-sm bg-sage px-6 text-lg font-medium text-deep transition-colors duration-300 hover:bg-sage-light lg:min-h-11 lg:px-5 lg:text-[17px]"
+              className="flex min-h-12 items-center justify-center rounded-sm bg-slate px-6 text-lg font-medium text-paper transition-colors duration-300 hover:bg-ink lg:min-h-11 lg:px-5 lg:text-[17px]"
             >
               {t('seva')}
             </Link>

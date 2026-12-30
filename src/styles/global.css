@@ -10,19 +10,15 @@
     var(--font-cormorant), var(--font-noto-gurmukhi), Georgia, serif;
 }
 
-/** GarhAnand v2 palette. `bronze` and `moss` are the text-safe shades of gold and sage on light surfaces. */
+/** GarhAnand v2 palette. On light surfaces accent text is `rust`; on `slate` it is `gold-light`, as `gold` is only legible on `ink`. */
 @theme {
-  --color-deep: #0a1e1e;
-  --color-primary: #0f2a2a;
-  --color-raised: #163535;
-  --color-sand: #eae3d5;
-  --color-cream: #f5f1e8;
-  --color-pine: #1a2e2e;
-  --color-gold: #c2a36b;
-  --color-bronze: #755721;
-  --color-sage: #7faf9b;
-  --color-sage-light: #8fbfab;
-  --color-moss: #3a6453;
+  --color-paper: #f3f3f2;
+  --color-charcoal: #313130;
+  --color-ink: #252b2c;
+  --color-slate: #495759;
+  --color-gold: #d8af6b;
+  --color-gold-light: #ebd5b0;
+  --color-rust: #a44624;
   --leading-display: 1.12;
   --tracking-display: -0.015em;
 }

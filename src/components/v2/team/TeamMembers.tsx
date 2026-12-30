@@ -20,7 +20,7 @@ function MemberPortrait(props: { member: TeamMember }) {
     return (
       <span
         aria-hidden
-        className="flex aspect-4/5 w-full items-center justify-center rounded-sm bg-primary font-display text-3xl text-gold"
+        className="flex aspect-4/5 w-full items-center justify-center rounded-sm bg-slate font-display text-3xl text-gold-light"
       >
         {getInitials(props.member.name)}
       </span>
@@ -56,13 +56,13 @@ export function TeamMembers() {
             >
               <MemberPortrait member={member} />
               <span>
-                <span className="block font-display text-2xl leading-display font-medium decoration-bronze/60 decoration-1 underline-offset-4 group-hover:underline md:text-3xl">
+                <span className="block font-display text-2xl leading-display font-medium decoration-rust/60 decoration-1 underline-offset-4 group-hover:underline md:text-3xl">
                   {member.name}
                 </span>
-                <span className="mt-1 block text-lg text-moss">
+                <span className="mt-1 block text-lg text-slate">
                   {member.role}
                 </span>
-                <span className="mt-2 block text-lg leading-relaxed text-pine/80">
+                <span className="mt-2 block text-lg leading-relaxed text-charcoal/80">
                   {member.summary}
                 </span>
               </span>
@@ -90,8 +90,8 @@ export function TeamMembers() {
               >
                 {selectedMember.name}
               </h2>
-              <p className="mt-2 text-lg text-moss">{selectedMember.role}</p>
-              <div className="mt-6 max-w-xl space-y-5 text-lg text-pine/90">
+              <p className="mt-2 text-lg text-slate">{selectedMember.role}</p>
+              <div className="mt-6 max-w-xl space-y-5 text-lg text-charcoal/90">
                 {selectedMember.bio.map((paragraph) => (
                   <p key={paragraph}>{paragraph}</p>
                 ))}

@@ -30,7 +30,7 @@ export default async function HomePage(props: Props) {
   setRequestLocale(locale);
 
   return (
-    <div className="bg-primary">
+    <div className="bg-slate">
       <HomeNavbar />
       <main>
         <HomeHero />

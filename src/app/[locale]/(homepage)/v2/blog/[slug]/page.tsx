@@ -100,15 +100,15 @@ export default async function BlogPostPage(props: BlogPostPageProps) {
     t('hero_image_alt', { title: post.title });
 
   return (
-    <div className="bg-primary">
+    <div className="bg-slate">
       <HomeNavbar />
       <main>
         <article>
-          <header className="px-5 py-14 text-cream sm:px-8 md:py-20">
+          <header className="px-5 py-14 text-paper sm:px-8 md:py-20">
             <div className="mx-auto max-w-3xl">
               <Link
                 href="/v2/blog/"
-                className="inline-block py-2 text-lg text-gold transition-colors duration-300 hover:text-cream"
+                className="inline-block py-2 text-lg text-gold-light transition-colors duration-300 hover:text-paper"
               >
                 {t('back_to_blog')}
               </Link>
@@ -116,15 +116,15 @@ export default async function BlogPostPage(props: BlogPostPageProps) {
                 {post.title}
               </h1>
               {post.excerpt ? (
-                <p className="mt-6 text-xl text-cream/80">{post.excerpt}</p>
+                <p className="mt-6 text-xl text-paper/80">{post.excerpt}</p>
               ) : null}
-              <p className="mt-6 text-lg text-sage">
+              <p className="mt-6 text-lg text-gold-light">
                 {dateFormatter.format(new Date(post.publishedAt))}
               </p>
             </div>
           </header>
 
-          <div className="bg-sand px-5 py-14 text-pine sm:px-8 md:py-20">
+          <div className="bg-paper px-5 py-14 text-charcoal sm:px-8 md:py-20">
             {hero ? (
               <Image
                 alt={imageAlt}

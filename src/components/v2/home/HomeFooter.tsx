@@ -53,7 +53,7 @@ export function HomeFooter() {
   const t = useTranslations('HomeFooter');
 
   return (
-    <footer id="contact" className="bg-deep py-14 text-cream md:py-20">
+    <footer id="contact" className="bg-gold-light py-14 text-charcoal md:py-20">
       <div className="mx-auto max-w-[1200px] px-5 sm:px-8">
         <div className="grid gap-12 md:grid-cols-[1.6fr_1fr_auto] md:gap-16">
           <div>
@@ -67,25 +67,23 @@ export function HomeFooter() {
               />
               {t('brand_name')}
             </div>
-            <div className="mt-6 max-w-md space-y-3 text-lg text-cream/75">
+            <div className="mt-6 max-w-md space-y-3 text-lg">
               <p>{t('description_1')}</p>
               <p>{t('description_2')}</p>
             </div>
-            <p lang="pa" className="mt-6 font-gurmukhi text-xl text-gold">
+            <p lang="pa" className="mt-6 font-gurmukhi text-xl">
               {t('gurmukhi_line')}
             </p>
           </div>
 
           <div>
-            <h2 className="font-display text-xl text-gold">
-              {t('contact_heading')}
-            </h2>
+            <h2 className="font-display text-xl">{t('contact_heading')}</h2>
             <ul className="mt-3">
               {CONTACT_LINKS.map((item) => (
                 <li key={item.href}>
                   <a
                     href={item.href}
-                    className="inline-block py-1.5 text-lg wrap-anywhere text-cream/80 transition-colors duration-300 hover:text-cream"
+                    className="inline-block py-1.5 text-lg wrap-anywhere decoration-charcoal/60 underline-offset-4 hover:underline"
                   >
                     {item.label}
                   </a>
@@ -95,9 +93,7 @@ export function HomeFooter() {
           </div>
 
           <div>
-            <h2 className="font-display text-xl text-gold">
-              {t('follow_heading')}
-            </h2>
+            <h2 className="font-display text-xl">{t('follow_heading')}</h2>
             <div className="mt-4 flex gap-3">
               {SOCIAL_LINKS.map((item) => (
                 <a
@@ -106,7 +102,7 @@ export function HomeFooter() {
                   target="_blank"
                   rel="noreferrer noopener"
                   aria-label={item.label}
-                  className="flex size-11 items-center justify-center rounded-full bg-raised transition-colors duration-300 hover:bg-gold hover:text-deep"
+                  className="flex size-11 items-center justify-center rounded-full bg-slate text-paper transition-colors duration-300 hover:bg-ink"
                 >
                   {item.icon}
                 </a>
@@ -115,7 +111,7 @@ export function HomeFooter() {
           </div>
         </div>
 
-        <div className="mt-14 flex flex-col gap-2 border-t border-gold/15 pt-6 text-base text-cream/65 sm:flex-row sm:justify-between">
+        <div className="mt-14 flex flex-col gap-2 border-t border-charcoal/25 pt-6 text-base sm:flex-row sm:justify-between">
           <p>
             {/* oxlint-disable-next-line react/purity -- The year only needs to be current when the page renders. */}
             {t('copyright', { year: new Date().getFullYear() })}

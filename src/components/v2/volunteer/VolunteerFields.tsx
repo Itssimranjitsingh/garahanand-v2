@@ -1,5 +1,5 @@
 const controlStyles =
-  'mt-2 min-h-12 w-full rounded-sm border border-pine/40 bg-transparent px-4 py-2 text-lg';
+  'mt-2 min-h-12 w-full rounded-sm border border-charcoal/40 bg-transparent px-4 py-2 text-lg';
 
 type FieldProps = {
   name: string;
@@ -14,14 +14,17 @@ function FieldLabel(props: FieldProps & { children: React.ReactNode }) {
       <label htmlFor={props.name} className="text-lg font-medium">
         {props.label}
         {props.required ? (
-          <span aria-hidden className="text-bronze">
+          <span aria-hidden className="text-rust">
             {' *'}
           </span>
         ) : null}
       </label>
       {props.children}
       {props.hint ? (
-        <p id={`${props.name}-hint`} className="mt-2 text-base text-pine/75">
+        <p
+          id={`${props.name}-hint`}
+          className="mt-2 text-base text-charcoal/75"
+        >
           {props.hint}
         </p>
       ) : null}
@@ -111,7 +114,7 @@ export function CheckboxGroup(props: {
               type="checkbox"
               name={props.name}
               value={option}
-              className="size-5 shrink-0 cursor-pointer accent-moss"
+              className="size-5 shrink-0 cursor-pointer accent-slate"
             />
             {option}
           </label>

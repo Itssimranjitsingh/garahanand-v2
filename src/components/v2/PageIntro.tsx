@@ -14,14 +14,14 @@ export function PageIntro(props: {
   return (
     <HomeSection tone="dark">
       {props.eyebrow ? (
-        <p className="mb-2 font-display text-lg text-gold italic [font-synthesis-style:none]">
+        <p className="mb-2 font-display text-lg text-gold-light italic [font-synthesis-style:none]">
           {props.eyebrow}
         </p>
       ) : null}
       <h1 className="max-w-3xl font-display text-[clamp(2.75rem,6vw,4.5rem)] leading-display tracking-display text-balance">
         {props.heading}
       </h1>
-      <p className="mt-6 max-w-2xl text-xl text-cream/80">{props.intro}</p>
+      <p className="mt-6 max-w-2xl text-xl text-paper/80">{props.intro}</p>
     </HomeSection>
   );
 }

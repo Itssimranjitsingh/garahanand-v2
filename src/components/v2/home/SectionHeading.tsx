@@ -12,7 +12,7 @@ export function SectionHeading(props: {
     <header className="mb-10 grid gap-x-16 gap-y-5 md:mb-14 lg:grid-cols-2 lg:items-end">
       <div>
         <p
-          className={`mb-2 font-display text-lg italic ${isDark ? 'text-gold' : 'text-bronze'}`}
+          className={`mb-2 font-display text-lg italic ${isDark ? 'text-gold-light' : 'text-rust'}`}
         >
           {props.eyebrow}
         </p>
@@ -22,7 +22,7 @@ export function SectionHeading(props: {
       </div>
       {props.description ? (
         <p
-          className={`max-w-xl text-lg ${isDark ? 'text-cream/75' : 'text-pine/80'}`}
+          className={`max-w-xl text-lg ${isDark ? 'text-paper/75' : 'text-charcoal/80'}`}
         >
           {props.description}
         </p>

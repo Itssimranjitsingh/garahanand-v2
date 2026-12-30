@@ -30,7 +30,7 @@ function RuleBlock(props: { block: string }) {
  */
 export function RuleBody(props: { body: string }) {
   return (
-    <div className="space-y-6 text-xl leading-[1.8] text-pine/85">
+    <div className="space-y-6 text-xl leading-[1.8] text-charcoal/85">
       {props.body.split('\n\n').map((block) => (
         <RuleBlock key={block} block={block} />
       ))}

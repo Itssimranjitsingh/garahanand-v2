@@ -30,15 +30,15 @@ export function Dialog(props: {
           event.currentTarget.close();
         }
       }}
-      className="m-auto max-h-[calc(100dvh-2rem)] w-[calc(100%-2rem)] max-w-5xl overflow-y-auto overscroll-contain rounded-sm bg-cream text-pine backdrop:bg-deep/85"
+      className="m-auto max-h-[calc(100dvh-2rem)] w-[calc(100%-2rem)] max-w-5xl overflow-y-auto overscroll-contain rounded-sm bg-white text-charcoal backdrop:bg-ink/85"
     >
       <form
         method="dialog"
-        className="sticky top-0 z-10 flex justify-end bg-cream px-5 py-3 sm:px-8"
+        className="sticky top-0 z-10 flex justify-end bg-white px-5 py-3 sm:px-8"
       >
         <button
           type="submit"
-          className="min-h-11 cursor-pointer rounded-sm border border-pine/30 px-5 text-base transition-colors duration-300 hover:bg-pine/5"
+          className="min-h-11 cursor-pointer rounded-sm border border-charcoal/30 px-5 text-base transition-colors duration-300 hover:bg-charcoal/5"
         >
           {props.closeLabel}
         </button>

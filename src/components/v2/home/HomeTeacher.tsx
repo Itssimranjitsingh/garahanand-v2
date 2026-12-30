@@ -44,7 +44,7 @@ function JathedarLetter() {
           >
             {t('title')}
           </h3>
-          <p lang={locale} className="mt-3 font-gurmukhi text-lg text-bronze">
+          <p lang={locale} className="mt-3 font-gurmukhi text-lg text-rust">
             {t('name')}
           </p>
         </div>
@@ -52,9 +52,9 @@ function JathedarLetter() {
 
       <div
         lang={locale}
-        className="space-y-6 font-gurmukhi text-lg leading-[1.95] text-pine/90"
+        className="space-y-6 font-gurmukhi text-lg leading-[1.95] text-charcoal/90"
       >
-        <p className="text-xl leading-[1.95] whitespace-pre-line text-pine">
+        <p className="text-xl leading-[1.95] whitespace-pre-line text-charcoal">
           {t('opening_verse')}
         </p>
 
@@ -63,9 +63,7 @@ function JathedarLetter() {
         ))}
 
         <blockquote className="py-4 text-center">
-          <p className="text-2xl leading-[1.8] text-bronze">
-            {t('pull_quote')}
-          </p>
+          <p className="text-2xl leading-[1.8] text-rust">{t('pull_quote')}</p>
           <p className="mt-3">{t('reflection')}</p>
         </blockquote>
 
@@ -75,9 +73,9 @@ function JathedarLetter() {
 
         <p>{t('closing_prayer')}</p>
 
-        <footer className="border-t border-pine/15 pt-6 text-pine">
+        <footer className="border-t border-charcoal/15 pt-6 text-charcoal">
           <p>{t('closing_line')}</p>
-          <p className="text-bronze">{t('role')}</p>
+          <p className="text-rust">{t('role')}</p>
           <p className="font-medium">{t('name')}</p>
         </footer>
       </div>
@@ -104,12 +102,12 @@ export function HomeTeacher() {
           />
           <figcaption lang={locale} className="mt-4 font-gurmukhi">
             <p className="text-xl">{t('name')}</p>
-            <p className="mt-1 text-base text-gold">{t('role')}</p>
+            <p className="mt-1 text-base text-gold-light">{t('role')}</p>
           </figcaption>
         </figure>
 
         <div>
-          <p className="mb-2 font-display text-lg text-gold italic">
+          <p className="mb-2 font-display text-lg text-gold-light italic">
             {t('eyebrow')}
           </p>
           <h2 className="font-display text-4xl leading-display tracking-display md:text-5xl">
@@ -119,14 +117,14 @@ export function HomeTeacher() {
             <p className="text-xl leading-[1.95] whitespace-pre-line md:text-2xl md:leading-[1.95]">
               {t('opening_verse')}
             </p>
-            <p className="max-w-2xl text-lg leading-[1.9] text-cream/75">
+            <p className="max-w-2xl text-lg leading-[1.9] text-paper/75">
               {t('excerpt')}
             </p>
             <blockquote>
-              <p className="text-xl leading-[1.8] text-gold">
+              <p className="text-xl leading-[1.8] text-gold-light">
                 {t('pull_quote')}
               </p>
-              <p className="mt-1 text-lg leading-[1.8] text-cream/75">
+              <p className="mt-1 text-lg leading-[1.8] text-paper/75">
                 {t('pull_quote_caption')}
               </p>
             </blockquote>
