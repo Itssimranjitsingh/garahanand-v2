@@ -2,7 +2,7 @@ import { useTranslations } from 'next-intl';
 import Image from 'next/image';
 
 const CONTACT_LINKS = [
-  { label: '+91 91155-51699', href: 'tel:+919115551699' },
+  { label: '+91 7508581008', href: 'tel:+917508581008' },
   { label: '+1 (909)-760-9765', href: 'tel:+19097609765' },
   { label: 'garhhanand@gmail.com', href: 'mailto:garhhanand@gmail.com' },
 ];
