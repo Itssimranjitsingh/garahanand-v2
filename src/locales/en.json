@@ -254,7 +254,10 @@
     "success_message": "Your seva has been received with gratitude. This contribution supports the continuation of Larivaar learning for students across the world.",
     "success_quote": "In the company of the holy, one finds the Naam.",
     "success_quote_source": "Guru Granth Sahib",
-    "return": "Return"
+    "return": "Return",
+    "volunteer_heading": "Give your time",
+    "volunteer_description": "Seva is also given by hand. Help with writing, camps, teaching, or preservation.",
+    "volunteer_link": "Join as a volunteer"
   },
   "HomeFooter": {
     "logo_alt": "GarhAnand logo",
@@ -387,6 +390,45 @@
         "body": "Garh Anand carries out its services through the Dasvandh (traditional Sikh contribution of one-tenth of one's earnings) donated by the Sikh congregation (Sangat) and its volunteers.\n\nTo maintain transparency, details of how Dasvandh contributions are allocated and distributed are shared with donors through newsletters."
       }
     ]
+  },
+  "VolunteerPage": {
+    "meta_title": "Volunteer | GarhAnand",
+    "meta_description": "Join GarhAnand as a volunteer and help preserve and teach handwritten Larivaar Gurbani.",
+    "eyebrow": "Join the seva",
+    "heading": "Volunteer with us",
+    "intro": "Tell us a little about yourself and how you would like to help. A member of our team will reply to you on WhatsApp.",
+    "required_note": "Fields marked * are required.",
+    "name_label": "Full name",
+    "age_label": "Age group",
+    "age_placeholder": "Select an age group",
+    "age_options": ["Under 18", "18–30", "31–50", "Over 50"],
+    "phone_label": "Phone or WhatsApp number",
+    "phone_hint": "Start with your country code, such as +91 or +1. If you are under 18, give a parent or guardian’s number.",
+    "email_label": "Email",
+    "city_label": "City",
+    "country_label": "Country",
+    "interests_label": "Seva you would like to help with",
+    "interests_options": [
+      "Gurbani writing",
+      "Manuscript preservation",
+      "Camps and workshops",
+      "Online teaching",
+      "Media and design"
+    ],
+    "availability_label": "When you can help",
+    "availability_options": [
+      "Weekdays",
+      "Weekends",
+      "During camps",
+      "Online only"
+    ],
+    "message_label": "Skills and message",
+    "message_hint": "Any experience or skills you have, and why you would like to join.",
+    "submit": "Continue on WhatsApp",
+    "submit_note": "WhatsApp opens with your details filled in, and you press send.",
+    "sent_note": "One step left: press send in WhatsApp to complete your enrolment.",
+    "open_whatsapp": "WhatsApp did not open? Open it here",
+    "whatsapp_heading": "Volunteer enrolment"
   },
   "GalleryPage": {
     "meta_title": "Gallery | Garah Anand",

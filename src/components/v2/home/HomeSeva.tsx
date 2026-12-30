@@ -5,6 +5,7 @@ import Image from 'next/image';
 import { useState } from 'react';
 import { buttonStyles } from '@/components/v2/home/buttonStyles';
 import { HomeSection } from '@/components/v2/home/HomeSection';
+import { Link } from '@/libs/I18nNavigation';
 
 const PRESETS = ['501', '1101', '2101'];
 const WHATSAPP_RECEIPT_URL = 'https://wa.me/919115551699';
@@ -213,6 +214,19 @@ export function HomeSeva() {
               <li key={item}>{item}</li>
             ))}
           </ul>
+
+          <h3 className="mt-10 font-display text-2xl">
+            {t('volunteer_heading')}
+          </h3>
+          <p className="mt-3 text-lg text-pine/80">
+            {t('volunteer_description')}
+          </p>
+          <Link
+            href="/v2/volunteer"
+            className={`mt-5 ${buttonStyles.outlineLight}`}
+          >
+            {t('volunteer_link')}
+          </Link>
         </div>
 
         <div className="space-y-8 rounded-sm bg-cream px-5 py-8 sm:p-10">
