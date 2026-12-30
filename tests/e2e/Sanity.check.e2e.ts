@@ -14,13 +14,13 @@ test.describe('Sanity', () => {
 
       await expect(
         page.getByRole('heading', {
-          name: 'Gurbani writing tradition',
+          name: 'ਗੁਰਬਾਣੀ ਲਿਖਣ ਪਰੰਪਰਾ',
         })
       ).toBeVisible();
     });
 
     test('should navigate to the about page', async ({ page }) => {
-      await page.goto('/v1');
+      await page.goto('/en/v1');
 
       await page.getByRole('link', { name: 'About' }).click();
 
@@ -32,7 +32,7 @@ test.describe('Sanity', () => {
     });
 
     test('should navigate to the portfolio page', async ({ page }) => {
-      await page.goto('/v1');
+      await page.goto('/en/v1');
 
       await page.getByRole('link', { name: 'Portfolio' }).click();
 

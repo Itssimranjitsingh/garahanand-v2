@@ -1,12 +1,25 @@
 import { detectBot } from '@arcjet/next';
 import { clerkMiddleware, createRouteMatcher } from '@clerk/nextjs/server';
 import createMiddleware from 'next-intl/middleware';
-import type { NextFetchEvent, NextRequest } from 'next/server';
-import { NextResponse } from 'next/server';
+import type { NextFetchEvent } from 'next/server';
+import { NextRequest, NextResponse } from 'next/server';
 import arcjet from '@/libs/Arcjet';
 import { routing } from './libs/I18nRouting';
 
-const handleI18nRouting = createMiddleware(routing);
+const i18nMiddleware = createMiddleware(routing);
+
+/**
+ * Routes by locale. The browser language is ignored so that first visits always open in the default locale,
+ * while a language picked in the switcher is still remembered through the locale cookie.
+ * @param request - The incoming request.
+ * @returns The locale-aware response.
+ */
+const handleI18nRouting = (request: NextRequest) => {
+  const headers = new Headers(request.headers);
+  headers.delete('accept-language');
+
+  return i18nMiddleware(new NextRequest(request.nextUrl, { headers }));
+};
 
 const isProtectedRoute = createRouteMatcher([
   '/dashboard(.*)',

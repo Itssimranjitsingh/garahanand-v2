@@ -5,7 +5,7 @@ test.describe('Visual testing', () => {
     test('should take screenshot of the homepage', async ({
       page,
     }, testInfo) => {
-      await page.goto('/');
+      await page.goto('/en');
 
       await expect(
         page.getByRole('heading', {
@@ -19,7 +19,7 @@ test.describe('Visual testing', () => {
     test('should take screenshot of the portfolio page', async ({
       page,
     }, testInfo) => {
-      await page.goto('/portfolio');
+      await page.goto('/en/portfolio');
 
       await expect(
         page.getByText('Here you can explore a growing collection', {
@@ -33,7 +33,7 @@ test.describe('Visual testing', () => {
     test('should take screenshot of the about page', async ({
       page,
     }, testInfo) => {
-      await page.goto('/about');
+      await page.goto('/en/about');
 
       await expect(
         page.getByText('Garah Anand is a space dedicated', { exact: false })
@@ -45,7 +45,7 @@ test.describe('Visual testing', () => {
     test('should take screenshot of the portfolio details page', async ({
       page,
     }, testInfo) => {
-      await page.goto('/portfolio/2');
+      await page.goto('/en/portfolio/2');
 
       await expect(
         page.getByText('This article is part of Garah Anand', { exact: false })
@@ -57,7 +57,7 @@ test.describe('Visual testing', () => {
     test('should take screenshot of the Punjabi homepage', async ({
       page,
     }, testInfo) => {
-      await page.goto('/pa');
+      await page.goto('/');
 
       await expect(
         page.getByRole('heading', {

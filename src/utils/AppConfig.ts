@@ -8,8 +8,8 @@ const localePrefix: LocalePrefixMode = 'as-needed';
 export const AppConfig = {
   name: 'Garah Anand',
   i18n: {
-    locales: ['en', 'hi', 'pa'],
-    defaultLocale: 'en',
+    locales: ['pa', 'en', 'hi'],
+    defaultLocale: 'pa',
     localePrefix,
   },
 };

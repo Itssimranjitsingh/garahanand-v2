@@ -2,18 +2,18 @@ import { expect, test } from '@playwright/test';
 
 test.describe('I18n', () => {
   test.describe('Language switching', () => {
-    test('should switch from English to Hindi using the homepage language control', async ({
+    test('should switch from Punjabi to Hindi using the homepage language control', async ({
       page,
     }) => {
       await page.goto('/');
 
       await expect(
         page.getByRole('heading', {
-          name: 'Gurbani writing tradition',
+          name: 'ਗੁਰਬਾਣੀ ਲਿਖਣ ਪਰੰਪਰਾ',
         })
       ).toBeVisible();
 
-      await page.getByLabel('Change language').selectOption('hi');
+      await page.getByLabel('ਭਾਸ਼ਾ ਬਦਲੋ').selectOption('hi');
 
       await expect(
         page.getByRole('heading', {
@@ -22,18 +22,22 @@ test.describe('I18n', () => {
       ).toBeVisible();
     });
 
-    test('should switch from English to Punjabi using the homepage language control', async ({
+    test('should switch from Punjabi to English and remember the choice using the homepage language control', async ({
       page,
     }) => {
       await page.goto('/');
 
-      await page.getByLabel('Change language').selectOption('pa');
+      await page.getByLabel('ਭਾਸ਼ਾ ਬਦਲੋ').selectOption('en');
 
-      await expect(
-        page.getByRole('heading', {
-          name: 'ਗੁਰਬਾਣੀ ਲਿਖਣ ਪਰੰਪਰਾ',
-        })
-      ).toBeVisible();
+      const heading = page.getByRole('heading', {
+        name: 'Gurbani writing tradition',
+      });
+
+      await expect(heading).toBeVisible();
+
+      await page.goto('/');
+
+      await expect(heading).toBeVisible();
     });
 
     test('should load Hindi Clerk strings on the sign-in page when the path uses the hi locale', async ({
