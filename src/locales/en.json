@@ -255,29 +255,190 @@
   "HomeCamps": {
     "eyebrow": "Immersive Learning",
     "title": "Camps and Retreats",
-    "quote": "Learning Larivaar at the camp changed my relationship with Gurbani entirely. The text came alive in a way I had never experienced in twenty years of reading.",
-    "quote_attribution": "Camp Participant, Anandpur 2024",
-    "camps": [
+    "description": "{count} camps and workshops across India and North America since 2021.",
+    "camp_count": "{count, plural, one {# camp} other {# camps}}",
+    "years": [
+      {
+        "year": "2026",
+        "camps": [
+          {
+            "name": "Delhi",
+            "detail": "Goshti camp"
+          }
+        ]
+      },
+      {
+        "year": "2025",
+        "camps": [
+          {
+            "name": "Likhariya",
+            "detail": "Camp"
+          },
+          {
+            "name": "Baru Sahib",
+            "detail": "Gurmukhi Akharkari workshop"
+          },
+          {
+            "name": "Ottawa",
+            "detail": "Workshop at OSS Gurmat Camp"
+          },
+          {
+            "name": "Irvine",
+            "detail": "Workshop at UC Irvine"
+          },
+          {
+            "name": "Charlotte",
+            "detail": "Workshop at GKD"
+          },
+          {
+            "name": "Fresno",
+            "detail": "Workshop at Jeevan Camp"
+          },
+          {
+            "name": "Maryland",
+            "detail": "Workshop at GHISS Camp"
+          }
+        ]
+      },
       {
         "year": "2024",
-        "location": "Anandpur Sahib",
-        "title": "Winter Larivaar Camp",
-        "days": "5 days",
-        "snippet": "Forty-two students gathered in the sacred city of Anandpur for five days of morning paath, afternoon study, and evening reflection."
+        "camps": [
+          {
+            "name": "Fresno",
+            "detail": "Workshop at Jeevan Camp"
+          },
+          {
+            "name": "California",
+            "detail": "Workshop at Dashmesh Camp"
+          },
+          {
+            "name": "Baru Sahib",
+            "detail": "August"
+          },
+          {
+            "name": "Mohali",
+            "detail": "June"
+          },
+          {
+            "name": "Rajpura",
+            "detail": "June"
+          },
+          {
+            "name": "Dehradun",
+            "detail": "June"
+          },
+          {
+            "name": "Shambhu",
+            "detail": "Giani Sher Singh Ji Asthan, June"
+          },
+          {
+            "name": "Bangalore",
+            "detail": "April"
+          },
+          {
+            "name": "Bangalore",
+            "detail": "March"
+          },
+          {
+            "name": "Majlis-e-Akharkar",
+            "detail": "7–10 February"
+          },
+          {
+            "name": "Bangalore",
+            "detail": "January"
+          }
+        ]
       },
       {
         "year": "2023",
-        "location": "Amritsar",
-        "title": "Darbar Sahib Intensive",
-        "days": "3 days",
-        "snippet": "Held in the shadow of Harmandir Sahib, participants studied Larivaar in the context of kirtan and seva."
+        "camps": [
+          {
+            "name": "Ludhiana",
+            "detail": "December"
+          },
+          {
+            "name": "Rajpura",
+            "detail": "November"
+          },
+          {
+            "name": "Delhi",
+            "detail": "Dussehra samagam, October"
+          },
+          {
+            "name": "Baru Sahib",
+            "detail": "July"
+          },
+          {
+            "name": "Rajpura",
+            "detail": "Workshop, June"
+          },
+          {
+            "name": "Haldwani",
+            "detail": "Nanakpuri, June"
+          },
+          {
+            "name": "Campers retreat",
+            "detail": "June"
+          },
+          {
+            "name": "AKJ samagam",
+            "detail": "Akharkari camp, May"
+          },
+          {
+            "name": "Nawanshahr",
+            "detail": "Sheikhpur Jadla, April"
+          },
+          {
+            "name": "Majlis-e-Akharkar",
+            "detail": "Gathering"
+          }
+        ]
       },
       {
-        "year": "2023",
-        "location": "Himachal Pradesh",
-        "title": "Mountain Retreat",
-        "days": "7 days",
-        "snippet": "A remote study camp in the hills — minimal distraction, deep learning, and the sound of Gurbani in the open air."
+        "year": "2022",
+        "camps": [
+          {
+            "name": "Ulhasnagar",
+            "detail": "Goshti camp, 3–4 December"
+          },
+          {
+            "name": "Mumbai",
+            "detail": "Akharkari workshop, 1–2 December"
+          },
+          {
+            "name": "Kashmir",
+            "detail": "Camp, 5 October"
+          },
+          {
+            "name": "Delhi",
+            "detail": "Samagam workshop, 1–2 October"
+          },
+          {
+            "name": "Ludhiana",
+            "detail": "Goshti camp, Jawaddi, 18 September"
+          },
+          {
+            "name": "Majlis-e-Akharkar",
+            "detail": "Gathering"
+          },
+          {
+            "name": "Delhi",
+            "detail": "Goshti camp"
+          },
+          {
+            "name": "Phagwara",
+            "detail": "Goshti camp"
+          }
+        ]
+      },
+      {
+        "year": "2021",
+        "camps": [
+          {
+            "name": "Phagwara",
+            "detail": "Akharkari workshop"
+          }
+        ]
       }
     ]
   },
